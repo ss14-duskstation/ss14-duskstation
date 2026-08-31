@@ -22,6 +22,7 @@ using Content.Server.Preferences.Managers;
 using Content.Server.ServerInfo;
 using Content.Server.ServerUpdates;
 using Content.Server.Voting.Managers;
+using Content.Shared._Starlight.DocumentManager;
 using Content.Shared._Harmony.JoinQueue;
 using Content.Shared.CCVar;
 using Content.Shared.Kitchen;
@@ -78,6 +79,7 @@ namespace Content.Server.Entry
         [Dependency] private readonly ServerApi _serverApi = default!;
         [Dependency] private readonly ServerInfoManager _serverInfo = default!;
         [Dependency] private readonly ServerUpdateManager _updateManager = default!;
+        [Dependency] private PreWrittenDocumentManager _documentManager = default!; // Starlight
 
         public override void PreInit()
         {
@@ -133,6 +135,7 @@ namespace Content.Server.Entry
             _job.Initialize();
             _rateLimit.Initialize();
             _joinQueue.Initialize(); // Harmony
+            _documentManager.Initialize(); // Starlight
         }
 
         public override void PostInit()
