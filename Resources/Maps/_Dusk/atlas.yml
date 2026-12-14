@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.7
+  engineVersion: 276.0.8
   forkId: ""
   forkVersion: ""
-  time: 12/12/2026 00:05:08
-  entityCount: 9716
+  time: 12/14/2026 16:52:37
+  entityCount: 9717
 maps:
 - 1
 grids:
@@ -4909,7 +4909,7 @@ entities:
       pos: -25.5,-21.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -113763.17
+      secondsUntilStateChange: -113918.08
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -6212,6 +6212,11 @@ entities:
     components:
     - type: Transform
       pos: -27.5,-9.5
+      parent: 2
+  - uid: 6614
+    components:
+    - type: Transform
+      pos: 9.5,21.5
       parent: 2
   - uid: 8268
     components:
