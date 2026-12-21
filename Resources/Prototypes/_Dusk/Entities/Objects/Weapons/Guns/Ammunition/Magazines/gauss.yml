@@ -13,12 +13,12 @@
   name: pistol magazine (.35 auto gauss)
   description: 20-round single-stack magazine for gauss pistols. Intended to hold thermal-kinetic gauss ammunition.
   components:
-  # - type: Tag
-  #   tags:
-  #     - GaussMagazinePistol
+  - type: Tag
+    tags:
+      - GaussMagazinePistol
   - type: BallisticAmmoProvider
-    # whitelist:
-    #   tags:
-    #     - GaussCartridgePistol
+    whitelist:
+      tags:
+        - GaussCartridgePistol
     proto: CartridgePistolGauss
     capacity: 20

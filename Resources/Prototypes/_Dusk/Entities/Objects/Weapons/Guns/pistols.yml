@@ -17,6 +17,41 @@
       path: /Audio/Weapons/Guns/Gunshots/mk58.ogg
 
 # Autopistol
+- type: entity
+  parent: WeaponPistolMk58
+  id: WeaponMachinePistol
+  name: Kolbe C77
+  description: A machine pistol designed during the first corporate wars. It has long since been outclassed but has its stubborn fans. Uses 7mm auto cartridges.
+  components:
+  - type: Gun
+    minAngle: 8
+    maxAngle: 48
+    angleIncrease: 8
+    angleDecay: 16
+    fireRate: 10
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/smg.ogg
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: MagazineMachinePistol
+        insertSound: /Audio/Weapons/Guns/MagIn/pistol_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/pistol_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - MagazineMachinePistol
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        priority: 1
+        whitelist:
+          tags:
+            - CartridgeMachinePistol
 
 # Gauss Pistol
 - type: entity
@@ -27,21 +62,21 @@
   components:
   - type: Gun
     fireRate: 6.2
-  # - type: ItemSlots
-  #   slots:
-  #     gun_magazine:
-  #       name: Magazine
-  #       startingItem: MagazinePistol
-  #       insertSound: /Audio/Weapons/Guns/MagIn/pistol_magin.ogg
-  #       ejectSound: /Audio/Weapons/Guns/MagOut/pistol_magout.ogg
-  #       priority: 2
-  #       whitelist:
-  #         tags:
-  #           - EnergyMagazinePistol
-  #       whitelistFailPopup: gun-magazine-whitelist-fail
-  #     gun_chamber:
-  #       name: Chamber
-  #       priority: 1
-  #       whitelist:
-  #         tags:
-  #           - EnergyCartridgePistol
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: MagazinePistolGauss
+        insertSound: /Audio/Weapons/Guns/MagIn/pistol_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/pistol_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - EnergyMagazinePistol
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        priority: 1
+        whitelist:
+          tags:
+            - EnergyCartridgePistol

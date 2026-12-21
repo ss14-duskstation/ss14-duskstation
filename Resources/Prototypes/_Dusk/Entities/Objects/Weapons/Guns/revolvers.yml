@@ -24,13 +24,13 @@
   parent: WeaponRevolverInspector
   id: WeaponRevolverSleuth
   name: Sleuth
-  description: A gauss revolver popular amongst Private Eyes. Slightly less available than the Inspector. Only takes .45 Thermal-Kinetic Magnum ammo.
+  description: A gauss revolver popular amongst Private Eyes. Slightly less available than the Inspector. Only takes .45 Magnum Gauss ammo.
   components:
   - type: RevolverAmmoProvider
-    # whitelist:
-    #   tags:
-    #     - GaussCartridgeMagnum
-    #     - GaussSpeedLoaderMagnum
+    whitelist:
+      tags:
+        - GaussCartridgeMagnum
+        - GaussSpeedLoaderMagnum
     proto: CartridgeMagnumGauss
     capacity: 6
     chambers: [ True, True, True, True, True, True ]

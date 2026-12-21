@@ -5,9 +5,9 @@
   description: A cardboard box of .45 magnum rounds. Intended to hold thermal-kineitc gauss ammunition.
   components:
   - type: BallisticAmmoProvider
-    # whitelist:
-    #   tags:
-    #     - GaussCartridgeMagnum
+    whitelist:
+      tags:
+        - GaussCartridgeMagnum
     proto: CartridgeMagnumGauss
 
 - type: entity
@@ -17,7 +17,7 @@
   description: A cardboard box of .35 auto rounds. Intended to hold thermal-kinetic gauss ammunition.
   components:
   - type: BallisticAmmoProvider
-    # whitelist:
-    #   tags:
-    #     - GaussCartridgePistol
+    whitelist:
+      tags:
+        - GaussCartridgePistol
     proto: CartridgePistolGauss
