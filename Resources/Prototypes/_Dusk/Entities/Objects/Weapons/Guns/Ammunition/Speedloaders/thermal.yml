@@ -4,6 +4,9 @@
   name: "speed loader (.45 thermal magnum)"
   description: Designed to quickly load up to six rounds of .45 magnum into an empty revolver. Intended to hold thermal-kineitc ammunition.
   components:
+  # - type: Tag
+  #   tags:
+  #     - EnergySpeedLoaderMagnum
   - type: BallisticAmmoProvider
     # whitelist:
     #   tags:

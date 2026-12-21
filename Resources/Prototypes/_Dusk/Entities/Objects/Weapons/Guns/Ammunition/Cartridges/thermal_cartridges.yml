@@ -9,3 +9,15 @@
   #     - EnergyCartridgeMagnum
   - type: CartridgeAmmo
     proto: BulletMagnumThermal
+
+- type: entity
+  parent: CartridgePistolIncendiary
+  id: CartridgePistolThermal
+  name: cartridge (.35 thermal auto)
+  description: A variant of .35 auto ammo, used by all manner of thermal-kinetic pistols and submachine guns.
+  components:
+  # - type: Tag
+  #   tags:
+  #     - EnergyCartridgePistol
+  - type: CartridgeAmmo
+    proto: BulletPistolThermal

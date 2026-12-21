@@ -18,4 +18,30 @@
 
 # Autopistol
 
-# Thermo-Cartridge Pistol
+# Gauss Pistol
+- type: entity
+  parent: WeaponPistolMk58
+  id: WeaponPistolGauss
+  name: Cordelia GHC-25
+  description: A Gauss Pistol. Takes Thermal-Kinetic .35 magazines.
+  components:
+  - type: Gun
+    fireRate: 6.2
+  # - type: ItemSlots
+  #   slots:
+  #     gun_magazine:
+  #       name: Magazine
+  #       startingItem: MagazinePistol
+  #       insertSound: /Audio/Weapons/Guns/MagIn/pistol_magin.ogg
+  #       ejectSound: /Audio/Weapons/Guns/MagOut/pistol_magout.ogg
+  #       priority: 2
+  #       whitelist:
+  #         tags:
+  #           - EnergyMagazinePistol
+  #       whitelistFailPopup: gun-magazine-whitelist-fail
+  #     gun_chamber:
+  #       name: Chamber
+  #       priority: 1
+  #       whitelist:
+  #         tags:
+  #           - EnergyCartridgePistol

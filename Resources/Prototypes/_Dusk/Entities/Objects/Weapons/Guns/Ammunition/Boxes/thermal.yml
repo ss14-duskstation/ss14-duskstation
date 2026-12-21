@@ -9,3 +9,15 @@
     #   tags:
     #     - EnergyCartridgeMagnum
     proto: CartridgeMagnumThermal
+
+- type: entity
+  parent: MagazineBoxPistolIncendiary
+  id: MagazineBoxPistolThermal
+  name: ammunition box (.35 thermal auto)
+  description: A cardboard box of .35 auto rounds. Intended to hold thermal-kinetic ammunition.
+  components:
+  - type: BallisticAmmoProvider
+    # whitelist:
+    #   tags:
+    #     - EnergyCartridgePistol
+    proto: CartridgePistolThermal
