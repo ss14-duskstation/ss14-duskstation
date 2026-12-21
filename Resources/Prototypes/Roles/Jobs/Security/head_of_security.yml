@@ -63,7 +63,7 @@
     back:
     - Flash
     - MagazinePistol
-    - WeaponPistolMk58
+    # - WeaponPistolMk58 # Dusk Change - Moved to Loadouts
 
 - type: chameleonOutfit
   id: HeadOfSecurityChameleonOutfit
