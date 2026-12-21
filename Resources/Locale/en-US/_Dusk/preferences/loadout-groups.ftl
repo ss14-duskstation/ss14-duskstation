@@ -28,3 +28,11 @@ loadout-group-headset-security = Security comms
 loadout-group-headset-doctor = Medical comms
 loadout-group-headset-chemist = Chemist comms
 loadout-group-headset-paramedic = Paramedic comms
+
+# Security Sidearms
+loadout-group-detective-sidearms = Detective revolvers
+loadout-group-security-sidearms = Security sidearms
+loadout-group-security-all-sidearms = Security sidearms
+loadout-group-detective-ammo = Detective ammo
+loadout-group-security-ammo = Security ammo
+loadout-group-security-all-ammo = Security ammo
