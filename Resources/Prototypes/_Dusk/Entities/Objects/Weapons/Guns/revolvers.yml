@@ -2,7 +2,7 @@
 - type: entity
   parent: [BaseWeaponRevolver, BaseSecurityContraband]
   id: WeaponRevolverSecurity
-  name: security service revolver (WIP)
+  name: Fife M2198
   description: its a revolver for security guards. sidegrade for the mk58
   components:
   - type: Gun
