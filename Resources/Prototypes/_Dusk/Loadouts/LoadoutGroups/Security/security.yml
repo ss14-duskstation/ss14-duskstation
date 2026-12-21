@@ -49,10 +49,13 @@
   - DetectiveFirearmSpeedLoaderMagnumGauss
 
 - type: loadoutGroup
-  parent: SecurityAmmo
   id: AllSecurityAmmo
   name: loadout-group-security-all-ammo
   minLimit: 1
   maxLimit: 1
-  loadouts:
+  loadouts: # Using a parent puts the speed loader for gauss rounds at the top, which autoselects it. This is bad.
+  - SecurityFirearmMagazinePistol
+  - SecurityFirearmMagazineMachinePistol
+  - SecurityFirearmMagazinePistolGauss
+  - SecurityFirearmSpeedLoaderMagnum
   - DetectiveFirearmSpeedLoaderMagnumGauss
