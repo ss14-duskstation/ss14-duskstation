@@ -1,0 +1,11 @@
+- type: entity
+  parent: CartridgeMagnumIncendiary
+  id: CartridgeMagnumThermal
+  name: cartridge (.45 thermal magnum)
+  description: Heavy magnum cartridge mostly used by revolvers. Contains thermal-kinetic ammunition.
+  components:
+  # - type: Tag
+  #   tags:
+  #     - EnergyCartridgeMagnum
+  - type: CartridgeAmmo
+    proto: BulletMagnumThermal

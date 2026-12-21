@@ -1,0 +1,26 @@
+# Security Service Revolver
+- type: entity
+  parent: [BaseWeaponRevolver, BaseSecurityContraband]
+  id: WeaponRevolverSecurity
+  name: security service revolver (WIP)
+  description: its a revolver for security guards. sidegrade for the mk58
+  components:
+  - type: Gun
+    selectedMode: SemiAuto
+    fireRate: 2.2
+    availableModes:
+    - SemiAuto
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Revolvers/inspector.rsi
+  - type: Clothing
+    sprite: Objects/Weapons/Guns/Revolvers/inspector.rsi
+  - type: Item
+    storedOffset: 0,-2
+  - type: StealTarget
+    stealGroup: OfficerHandgun
+
+# Detective Gauss Revolver
+- type: entity
+  parent: WeaponRevolverInspector
+  id: WeaponRevolverSleuth
+  name: Sleuth

@@ -1,0 +1,45 @@
+# Thermal Bullets
+## Basically Sci-Fi incends that don't ignite
+## I'd give them reduced armor penetration if I could
+- type: entity
+  parent: BaseBullet
+  id: BaseBulletThermal
+  categories: [ HideSpawnMenu ]
+  name: base bullet thermal
+  components:
+  - type: Projectile
+    damage: # Damage should be 3:4 Piercing to Heat. It should be 80% total damage of contemporary ammo
+      types:
+        Piercing: 6
+        Heat: 8
+  - type: PointLight
+    enabled: true
+    color: "#ff4300"
+    radius: 2.0
+    energy: 7.0
+
+# .35 thermal bullets
+- type: entity
+  parent: BaseBulletThermal
+  id: BulletPistolThermal
+  categories: [ HideSpawnMenu ]
+  name: bullet (.35 thermal auto)
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 5.5
+        Heat: 7.3
+
+# .45 thermal magnum
+- type: entity
+  parent: BaseBulletThermal
+  id: BulletMagnumThermal
+  categories: [ HideSpawnMenu ]
+  name: bullet (.45 thermal magnum)
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 12
+        Heat: 16
