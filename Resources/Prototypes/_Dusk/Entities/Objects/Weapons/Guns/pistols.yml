@@ -23,7 +23,7 @@
   parent: WeaponPistolMk58
   id: WeaponPistolGauss
   name: Cordelia GHC-25
-  description: A Gauss Pistol. Takes Thermal-Kinetic .35 magazines.
+  description: A Gauss Pistol. Takes .35 auto gauss magazines.
   components:
   - type: Gun
     fireRate: 6.2

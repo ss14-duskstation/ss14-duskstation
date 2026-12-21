@@ -1,0 +1,23 @@
+- type: entity
+  parent: CartridgeMagnumIncendiary
+  id: CartridgeMagnumGauss
+  name: cartridge (.45 magnum gauss)
+  description: Heavy magnum cartridge mostly used by gauss revolvers. Contains thermal-kinetic gauss ammunition.
+  components:
+  # - type: Tag
+  #   tags:
+  #     - GaussCartridgeMagnum
+  - type: CartridgeAmmo
+    proto: BulletMagnumGauss
+
+- type: entity
+  parent: CartridgePistolIncendiary
+  id: CartridgePistolGauss
+  name: cartridge (.35 auto gauss)
+  description: A variant of .35 auto ammo, used by all manner of thermal-kinetic gauss pistols and submachine guns.
+  components:
+  # - type: Tag
+  #   tags:
+  #     - GaussCartridgePistol
+  - type: CartridgeAmmo
+    proto: BulletPistolGauss

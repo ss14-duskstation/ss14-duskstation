@@ -1,0 +1,23 @@
+- type: entity
+  parent: MagazineBoxMagnumIncendiary
+  id: MagazineBoxMagnumGauss
+  name: ammunition box (.45 magnum gauss)
+  description: A cardboard box of .45 magnum rounds. Intended to hold thermal-kineitc gauss ammunition.
+  components:
+  - type: BallisticAmmoProvider
+    # whitelist:
+    #   tags:
+    #     - GaussCartridgeMagnum
+    proto: CartridgeMagnumGauss
+
+- type: entity
+  parent: MagazineBoxPistolIncendiary
+  id: MagazineBoxPistolGauss
+  name: ammunition box (.35 auto gauss)
+  description: A cardboard box of .35 auto rounds. Intended to hold thermal-kinetic gauss ammunition.
+  components:
+  - type: BallisticAmmoProvider
+    # whitelist:
+    #   tags:
+    #     - GaussCartridgePistol
+    proto: CartridgePistolGauss

@@ -1,11 +1,11 @@
-# Thermal Bullets
+# Gauss Bullets
 ## Basically Sci-Fi incends that don't ignite
 ## I'd give them reduced armor penetration if I could
 - type: entity
   parent: BaseBullet
-  id: BaseBulletThermal
+  id: BaseBulletGauss
   categories: [ HideSpawnMenu ]
-  name: base bullet thermal
+  name: base bullet gauss
   components:
   - type: Projectile
     damage: # Damage should be 3:4 Piercing to Heat. It should be 80% total damage of contemporary ammo
@@ -18,12 +18,12 @@
     radius: 2.0
     energy: 7.0
 
-# .35 thermal bullets
+# .35 gauss bullets
 - type: entity
-  parent: BaseBulletThermal
-  id: BulletPistolThermal
+  parent: BaseBulletGauss
+  id: BulletPistolGauss
   categories: [ HideSpawnMenu ]
-  name: bullet (.35 thermal auto)
+  name: bullet (.35 auto gauss)
   components:
   - type: Projectile
     damage:
@@ -31,12 +31,12 @@
         Piercing: 5.5
         Heat: 7.3
 
-# .45 thermal magnum
+# .45 magnum gauss bullets
 - type: entity
-  parent: BaseBulletThermal
-  id: BulletMagnumThermal
+  parent: BaseBulletGauss
+  id: BulletMagnumGauss
   categories: [ HideSpawnMenu ]
-  name: bullet (.45 thermal magnum)
+  name: bullet (.45 magnum gauss)
   components:
   - type: Projectile
     damage:
