@@ -9,14 +9,21 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocBuildingPermit
-    emagDocuments:
+    - DocCCTest
+    - DocCommandTest
+    - DocHoPTest
+    - DocSecTest
+    - DocWardenTest
+    - DocEngiTest
+    - DocMedicalTest
+    - DocSupplyTest
+    - DocScienceTest
+    - DocGeneralTest
+    - DocUnregulatedTest
+    - DocSyndicateTest
+    - DocPsychTest
+    - DocLawyerTest
     - DocSyndicateRecruitment
-    managerDocuments:
     - DocClownAAForm
     - DocXOMurder
 
@@ -28,16 +35,11 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocBuildingPermit
+    - DocCommandTest
     emagDocuments:
-    - DocSyndicateRecruitment
+    - DocSyndicateTest
     managerDocuments:
-    - DocClownAAForm
-    - DocXOMurder
+    - DocUnregulatedTest
 
 # HoP
 - type: entity
@@ -47,16 +49,11 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocBuildingPermit
+    - DocHoPTest
     emagDocuments:
-    - DocSyndicateRecruitment
+    - DocSyndicateTest
     managerDocuments:
-    - DocClownAAForm
-    - DocXOMurder
+    - DocUnregulatedTest
 
 # Supply
 - type: entity
@@ -66,16 +63,11 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocBuildingPermit
+    - DocSupplyTest
     emagDocuments:
-    - DocSyndicateRecruitment
+    - DocSyndicateTest
     managerDocuments:
-    - DocClownAAForm
-    - DocXOMurder
+    - DocUnregulatedTest
 
 # Science
 - type: entity
@@ -85,16 +77,11 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocBuildingPermit
+    - DocScienceTest
     emagDocuments:
-    - DocSyndicateRecruitment
+    - DocSyndicateTest
     managerDocuments:
-    - DocClownAAForm
-    - DocXOMurder
+    - DocUnregulatedTest
 
 # Engineering
 - type: entity
@@ -104,16 +91,11 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocBuildingPermit
+    - DocEngiTest
     emagDocuments:
-    - DocSyndicateRecruitment
+    - DocSyndicateTest
     managerDocuments:
-    - DocClownAAForm
-    - DocXOMurder
+    - DocUnregulatedTest
 
 # Medbay
 - type: entity
@@ -123,16 +105,12 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocBuildingPermit
+    - DocMedicalTest
+    - DocPsychTest
     emagDocuments:
-    - DocSyndicateRecruitment
+    - DocSyndicateTest
     managerDocuments:
-    - DocClownAAForm
-    - DocXOMurder
+    - DocUnregulatedTest
 
 # Warden
 - type: entity
@@ -142,16 +120,12 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocBuildingPermit
+    - DocSecTest
+    - DocWardenTest
     emagDocuments:
-    - DocSyndicateRecruitment
+    - DocSyndicateTest
     managerDocuments:
-    - DocClownAAForm
-    - DocXOMurder
+    - DocUnregulatedTest
 
 # Lawyer
 - type: entity
@@ -161,16 +135,11 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocBuildingPermit
+    - DocLawyerTest
     emagDocuments:
-    - DocSyndicateRecruitment
+    - DocSyndicateTest
     managerDocuments:
-    - DocClownAAForm
-    - DocXOMurder
+    - DocUnregulatedTest
 
 # Psychologist
 - type: entity
@@ -180,16 +149,11 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocBuildingPermit
+    - DocPsychTest
     emagDocuments:
-    - DocSyndicateRecruitment
+    - DocSyndicateTest
     managerDocuments:
-    - DocClownAAForm
-    - DocXOMurder
+    - DocUnregulatedTest
 
 # Non-departmental Non-job documents; Public documents; Civ/Service documents
 - type: entity
@@ -199,13 +163,8 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocBuildingPermit
+    - DocGeneralTest
     emagDocuments:
-    - DocSyndicateRecruitment
+    - DocSyndicateTest
     managerDocuments:
-    - DocClownAAForm
-    - DocXOMurder
+    - DocUnregulatedTest

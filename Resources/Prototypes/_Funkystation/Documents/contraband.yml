@@ -4,6 +4,6 @@
   id: DocSyndicateRecruitment
   name: doc-syndicate-recruitment-name
   description: doc-syndicate-recruitment-desc
-  category: DocCatContraband
+  category: DocCatSyndicate # Dusk - Contraband > Syndicate
   paperPrototype: Paper
   contentFileName: test.txt # TODO: Change this

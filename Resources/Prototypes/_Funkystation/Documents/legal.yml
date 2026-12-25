@@ -1,9 +1,0 @@
-- type: document
-  id: DocNda
-  name: doc-nda-name
-  description: doc-nda-desc
-  category: DocCatLegal
-  paperPrototype: Paper
-  contentFileName: test.txt # TODO: Change this
-  access:
-    - Command
