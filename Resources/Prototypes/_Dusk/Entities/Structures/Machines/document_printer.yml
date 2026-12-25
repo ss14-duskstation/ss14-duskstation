@@ -1,0 +1,211 @@
+# Dusk Comment: DocumentPrinterPublic, DocumentPrinterBridge, and DocumentPrinterCC are migrated from _Funkystation, because we will give them different documents.
+
+# CentComm, should have All documents.
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterCC
+  categories: [ DoNotMap ]
+  suffix: CentComm
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocGeneralComplaint
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
+
+# Command, mapped in Bridge
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterBridge
+  suffix: Bridge
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocGeneralComplaint
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
+
+# HoP
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterHoP
+  suffix: HoP
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocGeneralComplaint
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
+
+# Supply
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterSupply
+  suffix: Supply
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocGeneralComplaint
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
+
+# Science
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterScience
+  suffix: Science
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocGeneralComplaint
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
+
+# Engineering
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterEngi
+  suffix: Engineering
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocGeneralComplaint
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
+
+# Medbay
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterMedical
+  suffix: Medical
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocGeneralComplaint
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
+
+# Warden
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterWarden
+  suffix: Warden
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocGeneralComplaint
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
+
+# Lawyer
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterLawyer
+  suffix: Lawyer
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocGeneralComplaint
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
+
+# Psychologist
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterPsych
+  suffix: Psychologist
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocGeneralComplaint
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
+
+# Non-departmental Non-job documents; Public documents; Civ/Service documents
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterPublic
+  suffix: Public Use
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocGeneralComplaint
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
