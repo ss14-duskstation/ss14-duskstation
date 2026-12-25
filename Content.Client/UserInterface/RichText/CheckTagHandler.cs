@@ -1,3 +1,5 @@
+// Dusk Note: This is RMC/Forky code - Fillable Paperwork port
+
 using System.Diagnostics.CodeAnalysis;
 using System.Numerics;
 using Robust.Client.UserInterface.RichText;
@@ -15,7 +17,7 @@ public sealed class CheckTagHandler : IMarkupTagHandler
 {
     public string Name => "check";
     private static int _checkCounter = 0;
-    
+
     /// <summary>
     /// Font line height set by PaperWindow to ensure buttons match text height
     /// </summary>

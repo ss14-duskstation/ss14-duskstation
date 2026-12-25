@@ -58,6 +58,7 @@ public sealed partial class PaperComponent : Component
         }
     }
 
+// Dusk Change Start - RMC/Forky - Fillable Paperwork
     [Serializable, NetSerializable]
     public sealed class PaperSignatureRequestMessage : BoundUserInterfaceMessage
     {
@@ -68,6 +69,7 @@ public sealed partial class PaperComponent : Component
             SignatureIndex = signatureIndex;
         }
     }
+// Dusk Change End
 
     [Serializable, NetSerializable]
     public enum PaperUiKey

@@ -23,7 +23,7 @@ public sealed partial class PaperBoundUserInterface : BoundUserInterface // Dusk
 
         _window = this.CreateWindow<PaperWindow>();
         _window.OnSaved += InputOnTextEntered;
-        _window.OnSignatureRequested += OnSignatureRequested;
+        _window.OnSignatureRequested += OnSignatureRequested; // Dusk Change - RMC/Forky - Fillable Paperwork
         // Start Dusk Change: DV typing indicators
         _window.Typing += OnTyping; // DeltaV
         _window.SubmitPressed += OnSubmit; // DeltaV
@@ -57,8 +57,10 @@ public sealed partial class PaperBoundUserInterface : BoundUserInterface // Dusk
         }
     }
 
+// Dusk Change Start - RMC/Forky - Fillable Paperwork
     private void OnSignatureRequested(int signatureIndex)
     {
         SendMessage(new PaperSignatureRequestMessage(signatureIndex));
     }
+// Dusk Change End
 }

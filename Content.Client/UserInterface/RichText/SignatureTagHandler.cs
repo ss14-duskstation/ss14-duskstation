@@ -1,3 +1,5 @@
+// Dusk Note: This is RMC/Forky code - Fillable Paperwork port
+
 using System.Diagnostics.CodeAnalysis;
 using System.Numerics;
 using Robust.Client.UserInterface.RichText;
@@ -17,7 +19,7 @@ public sealed class SignatureTagHandler : IMarkupTagHandler
 {
     public string Name => "signature";
     private static int _signatureCounter = 0;
-    
+
     /// <summary>
     /// Font line height set by PaperWindow to ensure buttons match text height
     /// </summary>
