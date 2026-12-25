@@ -19,7 +19,7 @@
   description: A machine printed circuit board for a heavy-duty document printer. This one is tagged "Supply".
   components:
   - type: MachineBoard
-    prototype: DocumentPrinter
+    prototype: DocumentPrinterSupply
     stackRequirements:
       Steel: 1
       Manipulator: 2
