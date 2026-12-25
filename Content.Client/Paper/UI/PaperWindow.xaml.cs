@@ -305,6 +305,7 @@ namespace Content.Client.Paper.UI
         }
 
     // Dusk Note: Comments in this section were heavily reworded, reorganized, removed, and changed - RMC/Forky - Fillable Paperwork
+
         /// <summary>
         /// Populate the paper window with content based on the current paper state.
         /// Handles both editing mode (showing text input) and reading mode (showing formatted text).
@@ -400,9 +401,9 @@ namespace Content.Client.Paper.UI
             // Clear existing stamps first, then add all current ones
             StampDisplay.RemoveAllChildren();
             StampDisplay.RemoveStamps();
-            foreach (var stamper in state.StampedBy)
+            foreach(var stamper in state.StampedBy)
             {
-                StampDisplay.AddStamp(new StampWidget { StampInfo = stamper });
+                StampDisplay.AddStamp(new StampWidget{ StampInfo = stamper });
             }
         }
 
@@ -436,11 +437,10 @@ namespace Content.Client.Paper.UI
                 mode |= DragMode.Right;
             }
 
-            if ((mode & _allowedResizeModes) == DragMode.None)
+            if((mode & _allowedResizeModes) == DragMode.None)
             {
                 return DragMode.Move;
             }
-
             return mode & _allowedResizeModes;
         }
 
@@ -492,10 +492,12 @@ namespace Content.Client.Paper.UI
             if (MaxInputLength != -1)
             {
                 var inputLength = Input.TextLength;
+
                 // Display current vs maximum character count
                 FillStatus.Text = Loc.GetString("paper-ui-fill-level",
                     ("currentLength", inputLength),
                     ("maxLength", MaxInputLength));
+
                 // Disable the save button if we've exceeded the character limit
                 SaveButton.Disabled = inputLength > MaxInputLength;
             }
