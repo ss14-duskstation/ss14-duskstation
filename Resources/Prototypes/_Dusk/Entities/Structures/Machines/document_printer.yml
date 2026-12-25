@@ -33,6 +33,8 @@
   id: DocumentPrinterBridge
   suffix: Bridge
   components:
+  - type: Machine
+    board: DocumentPrinterBridgeCircuitboard
   - type: DocumentPrinter
     availableDocuments:
     - DocCommandTest
@@ -47,6 +49,8 @@
   id: DocumentPrinterHoP
   suffix: HoP
   components:
+  - type: Machine
+    board: DocumentPrinterHoPCircuitboard
   - type: DocumentPrinter
     availableDocuments:
     - DocHoPTest
@@ -61,6 +65,8 @@
   id: DocumentPrinterSupply
   suffix: Supply
   components:
+  - type: Machine
+    board: DocumentPrinterSupplyCircuitboard
   - type: DocumentPrinter
     availableDocuments:
     - DocSupplyTest
@@ -75,6 +81,8 @@
   id: DocumentPrinterScience
   suffix: Science
   components:
+  - type: Machine
+    board: DocumentPrinterScienceCircuitboard
   - type: DocumentPrinter
     availableDocuments:
     - DocScienceTest
@@ -89,6 +97,8 @@
   id: DocumentPrinterEngi
   suffix: Engineering
   components:
+  - type: Machine
+    board: DocumentPrinterEngiCircuitboard
   - type: DocumentPrinter
     availableDocuments:
     - DocEngiTest
@@ -103,6 +113,8 @@
   id: DocumentPrinterMedical
   suffix: Medical
   components:
+  - type: Machine
+    board: DocumentPrinterMedicalCircuitboard
   - type: DocumentPrinter
     availableDocuments:
     - DocMedicalTest
@@ -118,6 +130,8 @@
   id: DocumentPrinterWarden
   suffix: Warden
   components:
+  - type: Machine
+    board: DocumentPrinterWardenCircuitboard
   - type: DocumentPrinter
     availableDocuments:
     - DocSecTest
@@ -133,6 +147,8 @@
   id: DocumentPrinterLawyer
   suffix: Lawyer
   components:
+  - type: Machine
+    board: DocumentPrinterLawyerCircuitboard
   - type: DocumentPrinter
     availableDocuments:
     - DocLawyerTest
@@ -147,6 +163,8 @@
   id: DocumentPrinterPsych
   suffix: Psychologist
   components:
+  - type: Machine
+    board: DocumentPrinterPsychCircuitboard
   - type: DocumentPrinter
     availableDocuments:
     - DocPsychTest
