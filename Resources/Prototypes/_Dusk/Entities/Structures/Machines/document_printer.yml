@@ -19,6 +19,7 @@
     - DocSecPermit
     - DocSecPersonnelSearch
     - DocSecDepartmentSearch
+    - DocLizardScare
 
 # Command, mapped in Bridge
 - type: entity
@@ -34,7 +35,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # HoP
 - type: entity
@@ -50,7 +51,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Supply
 - type: entity
@@ -66,7 +67,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Science
 - type: entity
@@ -82,7 +83,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Engineering
 - type: entity
@@ -98,7 +99,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Medbay
 - type: entity
@@ -114,7 +115,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Warden
 - type: entity
@@ -137,7 +138,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Lawyer
 - type: entity
@@ -153,7 +154,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Psychologist
 - type: entity
@@ -169,7 +170,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Non-departmental Non-job documents; Public documents; Civ/Service documents
 - type: entity
@@ -183,4 +184,4 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare

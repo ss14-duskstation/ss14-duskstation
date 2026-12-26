@@ -22,3 +22,7 @@ doc-sec-permit-desc = Permits a member of the crew to have a piece of Light Cont
 
 doc-departmental-equipment-name = Departmental Equipment Permit
 doc-departmental-equipment-desc = Permits a member of the crew to have a piece of Departmental contraband.
+
+# Unregulated
+doc-lizard-scare-name = Lizard Scare!!!
+doc-lizard-scare-desc = WEH!!!
