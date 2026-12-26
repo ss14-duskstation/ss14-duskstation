@@ -380,14 +380,24 @@ public sealed partial class DocumentPrinterSystem : EntitySystem
         if (args.Handled || !comp.Jammed)
             return;
 
+        // Start Dusk Change: Swap checks to prevent misplaced popups
+        //if (!TryComp<WiresPanelComponent>(uid, out var panel) || !panel.Open)
+        //{
+        //    _popup.PopupEntity(Loc.GetString("document-printer-jam-panel-closed"), uid, args.User);
+        //    return;
+        //}
+
+        //if (!_toolSystem.HasQuality(args.Used, comp.JamClearToolQuality))
+        //    return;
+        if (!_toolSystem.HasQuality(args.Used, comp.JamClearToolQuality))
+            return;
+
         if (!TryComp<WiresPanelComponent>(uid, out var panel) || !panel.Open)
         {
             _popup.PopupEntity(Loc.GetString("document-printer-jam-panel-closed"), uid, args.User);
             return;
         }
-
-        if (!_toolSystem.HasQuality(args.Used, comp.JamClearToolQuality))
-            return;
+        // End Dusk Change
 
         var doAfterArgs = new DoAfterArgs(EntityManager, args.User, comp.JamClearDelay, new DocumentPrinterJamClearDoAfterEvent(), uid, target: uid, used: args.Used)
         {
