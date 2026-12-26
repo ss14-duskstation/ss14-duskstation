@@ -80,7 +80,7 @@ public sealed partial class DocumentPrinterComponent : Component
     /// 1 in number chance of a paper jam on each completed print or copy job. 0 or less disables jams.
     /// </summary>
     [DataField]
-    public int JamOneInChance = 60;
+    public int JamOneInChance = 120; // Dusk Change - 60 > 120 - Make it rarer
 
     /// <summary>
     /// True while jammed. Blocks all printing until cleared
@@ -92,7 +92,7 @@ public sealed partial class DocumentPrinterComponent : Component
     /// How long the doAfter to clear a jam takes
     /// </summary>
     [DataField]
-    public TimeSpan JamClearDelay = TimeSpan.FromSeconds(60);
+    public TimeSpan JamClearDelay = TimeSpan.FromSeconds(15); // Dusk Change - 60 > 15 - Its just too long.
 
     /// <summary>
     /// Tool quality required to clear a jam
