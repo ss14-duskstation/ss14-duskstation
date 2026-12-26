@@ -1,5 +1,7 @@
 # Dusk Comment: DocumentPrinterPublic, DocumentPrinterBridge, and DocumentPrinterCC are migrated from _Funkystation, because we will give them different documents.
 
+# Documents will show up in the order listed. They do not sort by alphabetical.
+
 # CentComm, should have All documents.
 - type: entity
   parent: BaseDocumentPrinter
@@ -9,23 +11,15 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocCCTest
-    - DocCommandTest
-    - DocHoPTest
-    - DocSecTest
-    - DocWardenTest
-    - DocEngiTest
-    - DocMedicalTest
-    - DocSupplyTest
-    - DocScienceTest
-    - DocGeneralTest
-    - DocUnregulatedTest
-    - DocSyndicateTest
-    - DocPsychTest
-    - DocLawyerTest
-    - DocSyndicateRecruitment
-    - DocClownAAForm
-    - DocXOMurder
+    - DocDepartmentalEquipment
+    - DocWardenArrest
+    - DocWardenSentenceReport
+    - DocWardenParole
+    - DocSecCommunityService
+    - DocSecPermit
+    - DocSecPersonnelSearch
+    - DocSecDepartmentSearch
+    - DocLizardScare
 
 # Command, mapped in Bridge
 - type: entity
@@ -41,7 +35,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # HoP
 - type: entity
@@ -57,7 +51,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Supply
 - type: entity
@@ -69,11 +63,11 @@
     board: DocumentPrinterSupplyCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocSupplyTest
+    - DocDepartmentalEquipment
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Science
 - type: entity
@@ -85,11 +79,11 @@
     board: DocumentPrinterScienceCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocScienceTest
+    - DocDepartmentalEquipment
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Engineering
 - type: entity
@@ -101,11 +95,11 @@
     board: DocumentPrinterEngiCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocEngiTest
+    - DocDepartmentalEquipment
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Medbay
 - type: entity
@@ -117,12 +111,11 @@
     board: DocumentPrinterMedicalCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocMedicalTest
-    - DocPsychTest
+    - DocDepartmentalEquipment
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Warden
 - type: entity
@@ -134,12 +127,18 @@
     board: DocumentPrinterWardenCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocSecTest
-    - DocWardenTest
+    - DocWardenArrest
+    - DocWardenSentenceReport
+    - DocWardenParole
+    - DocSecCommunityService
+    - DocSecPermit
+    - DocSecPersonnelSearch
+    - DocSecDepartmentSearch
+    - DocDepartmentalEquipment
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Lawyer
 - type: entity
@@ -155,7 +154,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Psychologist
 - type: entity
@@ -171,7 +170,7 @@
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Non-departmental Non-job documents; Public documents; Civ/Service documents
 - type: entity
@@ -181,8 +180,8 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralTest
+    - DocDepartmentalEquipment
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare

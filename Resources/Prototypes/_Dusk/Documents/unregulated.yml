@@ -5,3 +5,11 @@
   category: DocCatUnregulated
   paperPrototype: Paper
   contentFileName: test.txt
+
+- type: document
+  id: DocLizardScare
+  name: doc-lizard-scare-name
+  description: doc-lizard-scare-desc
+  category: DocCatUnregulated
+  paperPrototype: Paper
+  contentFileName: Lizard_Jumpscare.txt
