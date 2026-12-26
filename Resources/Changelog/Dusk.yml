@@ -2998,4 +2998,12 @@
   id: 316
   time: '2026-12-26T02:32:00.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/497
+- author: Dizzy-Eevee, mqole
+  changes:
+  - message: Pointing with a ranged weapon in your active hands will now show a crosshair
+      instead of an arrow.
+    type: Add
+  id: 317
+  time: '2026-12-26T03:12:01.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/500
 Order: -1
