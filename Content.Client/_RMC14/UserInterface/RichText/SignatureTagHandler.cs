@@ -1,4 +1,4 @@
-// Dusk Note: This is RMC/Forky code - Fillable Paperwork port
+// Dusk Note: This was originally in WizDen namespace - RMC/Forky code Fillable Paperwork port
 
 using System.Diagnostics.CodeAnalysis;
 using System.Numerics;
