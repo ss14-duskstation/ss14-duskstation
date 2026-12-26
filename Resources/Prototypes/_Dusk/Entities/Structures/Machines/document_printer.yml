@@ -1,5 +1,7 @@
 # Dusk Comment: DocumentPrinterPublic, DocumentPrinterBridge, and DocumentPrinterCC are migrated from _Funkystation, because we will give them different documents.
 
+# Documents will show up in the order listed. They do not sort by alphabetical.
+
 # CentComm, should have All documents.
 - type: entity
   parent: BaseDocumentPrinter
@@ -9,23 +11,14 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocCCTest
-    - DocCommandTest
-    - DocHoPTest
-    - DocSecTest
-    - DocWardenTest
-    - DocEngiTest
-    - DocMedicalTest
-    - DocSupplyTest
-    - DocScienceTest
-    - DocGeneralTest
-    - DocUnregulatedTest
-    - DocSyndicateTest
-    - DocPsychTest
-    - DocLawyerTest
-    - DocSyndicateRecruitment
-    - DocClownAAForm
-    - DocXOMurder
+    - DocDepartmentalEquipment
+    - DocWardenArrest
+    - DocWardenSentenceReport
+    - DocWardenParole
+    - DocSecCommunityService
+    - DocSecPermit
+    - DocSecPersonnelSearch
+    - DocSecDepartmentSearch
 
 # Command, mapped in Bridge
 - type: entity
@@ -69,7 +62,7 @@
     board: DocumentPrinterSupplyCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocSupplyTest
+    - DocDepartmentalEquipment
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -85,7 +78,7 @@
     board: DocumentPrinterScienceCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocScienceTest
+    - DocDepartmentalEquipment
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -101,7 +94,7 @@
     board: DocumentPrinterEngiCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocEngiTest
+    - DocDepartmentalEquipment
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -117,8 +110,7 @@
     board: DocumentPrinterMedicalCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocMedicalTest
-    - DocPsychTest
+    - DocDepartmentalEquipment
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -134,8 +126,14 @@
     board: DocumentPrinterWardenCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocSecTest
-    - DocWardenTest
+    - DocWardenArrest
+    - DocWardenSentenceReport
+    - DocWardenParole
+    - DocSecCommunityService
+    - DocSecPermit
+    - DocSecPersonnelSearch
+    - DocSecDepartmentSearch
+    - DocDepartmentalEquipment
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -181,7 +179,7 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralTest
+    - DocDepartmentalEquipment
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
