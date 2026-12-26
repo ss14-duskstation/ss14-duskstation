@@ -1,0 +1,61 @@
+# Sidearms
+- type: loadoutGroup
+  id: SecuritySidearms
+  name: loadout-group-security-sidearms
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - SecurityFirearmWeaponPistolMk58
+  - SecurityFirearmWeaponPistolMk49
+  - SecurityFirearmWeaponMachinePistol
+  - SecurityFirearmWeaponRevolverSecurity
+  - SecurityFirearmWeaponPistolGauss
+
+- type: loadoutGroup
+  id: DetectiveSidearms
+  name: loadout-group-detective-sidearms
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - DetectiveFirearmWeaponRevolverInspector
+  - DetectiveFirearmWeaponRevolverSleuth
+
+- type: loadoutGroup
+  parent: [SecuritySidearms, DetectiveSidearms]
+  id: AllSecuritySidearms
+  name: loadout-group-security-all-sidearms
+  minLimit: 1
+  maxLimit: 1
+
+# Ammo
+- type: loadoutGroup
+  id: SecurityAmmo
+  name: loadout-group-security-ammo
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - SecurityFirearmMagazinePistol
+  - SecurityFirearmMagazineMachinePistol
+  - SecurityFirearmMagazinePistolGauss
+  - SecurityFirearmSpeedLoaderMagnum
+
+- type: loadoutGroup
+  id: DetectiveAmmo
+  name: loadout-group-detective-ammo
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - SecurityFirearmSpeedLoaderMagnum
+  - DetectiveFirearmSpeedLoaderMagnumGauss
+
+- type: loadoutGroup
+  id: AllSecurityAmmo
+  name: loadout-group-security-all-ammo
+  minLimit: 1
+  maxLimit: 1
+  loadouts: # Using a parent puts the speed loader for gauss rounds at the top, which autoselects it. This is bad.
+  - SecurityFirearmMagazinePistol
+  - SecurityFirearmMagazineMachinePistol
+  - SecurityFirearmMagazinePistolGauss
+  - SecurityFirearmSpeedLoaderMagnum
+  - DetectiveFirearmSpeedLoaderMagnumGauss

@@ -1,0 +1,50 @@
+# Sidearm
+- type: loadout
+  id: SecurityFirearmWeaponPistolMk58
+  equipment:
+    pocket2: WeaponPistolMk58
+
+- type: loadout
+  id: SecurityFirearmWeaponPistolMk49
+  equipment:
+    pocket2: WeaponPistolMk49
+
+- type: loadout
+  id: SecurityFirearmWeaponMachinePistol
+  equipment:
+    pocket2: WeaponMachinePistol
+
+- type: loadout
+  id: SecurityFirearmWeaponRevolverSecurity
+  equipment:
+    pocket2: WeaponRevolverSecurity
+
+- type: loadout
+  id: SecurityFirearmWeaponPistolGauss
+  equipment:
+    pocket2: WeaponPistolGauss
+
+# Ammo
+- type: loadout
+  id: SecurityFirearmMagazinePistol
+  storage:
+    back:
+    - MagazinePistol
+
+- type: loadout
+  id: SecurityFirearmSpeedLoaderMagnum
+  storage:
+    back:
+    - SpeedLoaderMagnum
+
+- type: loadout
+  id: SecurityFirearmMagazinePistolGauss
+  storage:
+    back:
+    - MagazinePistolGauss
+
+- type: loadout
+  id: SecurityFirearmMagazineMachinePistol
+  storage:
+    back:
+    - MagazineMachinePistol

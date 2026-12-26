@@ -1,0 +1,10 @@
+- type: entity
+  parent: BaseBullet
+  id: BulletMachinePistol
+  categories: [ HideSpawnMenu ]
+  name: bullet (7mm auto)
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 9

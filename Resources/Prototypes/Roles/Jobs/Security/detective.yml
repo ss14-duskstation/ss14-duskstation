@@ -38,7 +38,7 @@
     eyes: ClothingEyesGlassesSecurity
     id: DetectivePDA
     # ears: ClothingHeadsetSecurity # Dusk Change: Headset moved to loadout option
-    belt: ClothingBeltHolsterFilled
+    belt: ClothingBeltHolster # Dusk Change - ClothingBeltHolsterFilled > ClothingBeltHolster - Weapons in Loadout
   storage:
     back:
     - Flash

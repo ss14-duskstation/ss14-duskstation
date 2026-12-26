@@ -428,6 +428,8 @@
   - SecurityBelt
   - HeadofSecurityOuterClothing
   - SecurityShoes
+  - AllSecuritySidearms # Dusk Change - Security Loadout Weapons
+  - AllSecurityAmmo # Dusk Change - Security Loadout Weapons
   - SurvivalSecurity
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -444,6 +446,8 @@
   - SecurityBelt
   - WardenOuterClothing
   - SecurityShoes
+  - AllSecuritySidearms # Dusk Change - Security Loadout Weapons
+  - AllSecurityAmmo # Dusk Change - Security Loadout Weapons
   - SurvivalSecurity
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -461,6 +465,8 @@
   - SecurityShoes
   - SecurityPDA
   - SecurityBelt
+  - SecuritySidearms # Dusk Change - Security Loadout Weapons
+  - SecurityAmmo # Dusk Change - Security Loadout Weapons
   - SurvivalSecurity
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -477,6 +483,8 @@
   - SecurityBackpack
   - DetectiveOuterClothing
   - SecurityShoes
+  - DetectiveSidearms # Dusk Change - Security Loadout Weapons
+  - DetectiveAmmo # Dusk Change - Security Loadout Weapons
   - SurvivalSecurity
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab

@@ -30,3 +30,22 @@
 # IPC Mask Tag for smoking
 - type: Tag
   id: IPCMaskWearable
+
+# Tags for Security Weapon Loadout Ammo
+- type: Tag
+  id: MagazineMachinePistol
+
+- type: Tag
+  id: CartridgeMachinePistol
+
+- type: Tag
+  id: GaussSpeedLoaderMagnum
+
+- type: Tag
+  id: GaussCartridgeMagnum
+
+- type: Tag
+  id: GaussCartridgePistol
+
+- type: Tag
+  id: GaussMagazinePistol
