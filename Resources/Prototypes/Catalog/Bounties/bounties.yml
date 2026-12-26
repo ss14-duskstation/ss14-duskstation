@@ -266,9 +266,14 @@
   entries:
   - name: bounty-item-monkey-cube
     amount: 3
+# Dusk Change Start - MonkeyCube --> AnimalCube and adds blacklist for mop buckets
     whitelist:
       tags:
-      - MonkeyCube
+      - AnimalCube # Dusk Change - MonkeyCube --> AnimalCube
+    blacklist:
+      tags:
+      - InorganicCube
+# Dusk Change End - MonkeyCube --> AnimalCube and adds blacklist for inorganic cubes
 
 - type: cargoBounty
   id: BountyMouse

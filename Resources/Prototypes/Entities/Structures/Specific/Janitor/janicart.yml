@@ -146,6 +146,11 @@
     - id: MopBucketCube
   - type: Sprite
     state: wrapper
+# Dusk Change start - inorganic tag to stop it counting for cube bounty
+  - type: Tag
+    tags:
+    - InorganicCube
+# Dusk Change end - inorganic tag to stop it counting for cube bounty
 
 # Janicart
 - type: entity
