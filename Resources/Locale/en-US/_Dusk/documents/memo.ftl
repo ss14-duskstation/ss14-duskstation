@@ -47,14 +47,45 @@ doc-memo-lawyer-name = MEMO - Lawyer
 doc-memo-lawyer-desc = A memorandum template for Lawyer use only.
 
 # Engineering Memos
+doc-memo-engineer-name = MEMO - Station Engineer
+doc-memo-engineer-desc = A memorandum template for Station Engineer use.
+
+doc-memo-tech-assistant-name = MEMO - Technical Assistant
+doc-memo-tech-assistant-desc = A memorandum template for Technical Assistant use.
 
 # Medical Memos
+doc-memo-doctor-name = MEMO - Medical Doctor
+doc-memo-doctor-desc = A memorandum template for Medical Doctor use.
+
+doc-memo-chemist-name = MEMO - Chemist
+doc-memo-chemist-desc = A memorandum template for Chemist use.
+
+doc-memo-med-intern-name = MEMO - Medical Intern
+doc-memo-med-intern-desc = A memorandum template for Medical Intern use.
+
+doc-memo-psychologist-name = MEMO - Psychologist
+doc-memo-psychologist-desc = A memorandum template for Psychologist use.
 
 # Supply Memos
+doc-memo-cargo-tech-name = MEMO - Cargo Technician
+doc-memo-cargo-tech-desc = A memorandum template for Cargo Technician use.
+
+doc-memo-salvager-name = MEMO - Salvager
+doc-memo-salvager-desc = A memorandum template for Salvager use.
+
+doc-memo-supply-assistant-name = MEMO - Supply Assistant
+doc-memo-supply-assistant-desc = A memorandum template for Supply Assistant use.
 
 # Science Memos
+doc-memo-scientist-name = MEMO - Scientist
+doc-memo-scientist-desc = A memorandum template for Scientist use.
 
-# Service Memos
+doc-memo-research-assistant-name = MEMO - Research Assistant
+doc-memo-research-assistant-desc = A memorandum template for Research Assistant use.
+
+# Service/Hospitality Memos
+doc-memo-botanist-name = MEMO - Botanist
+doc-memo-botanist-desc = A memorandum template for Botanist use.
 
 # Civ/General Memos
 

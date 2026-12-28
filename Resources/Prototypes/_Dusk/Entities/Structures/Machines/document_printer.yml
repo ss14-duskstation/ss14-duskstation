@@ -32,9 +32,20 @@
     - DocMemoGuard
     - DocMemoCadet
     - DocMemoCE
+    - DocMemoEngineer
+    - DocMemoTechAssistant
     - DocMemoCMO
+    - DocMemoDoctor
+    - DocMemoChemist
+    - DocMemoMedIntern
+    - DocMemoPsychologist
     - DocMemoQM
+    - DocMemoCargoTech
+    - DocMemoSalvager
+    - DocMemoSupplyAssistant
     - DocMemoRD
+    - DocMemoScientist
+    - DocMemoResearchAssistant
     - DocMemoHoP
     - DocMemoLawyer
     - FunkyDocMemoSyndicate
@@ -93,6 +104,9 @@
     - DocDepartmentalEquipment
     # Memos
     - DocMemoQM
+    - DocMemoCargoTech
+    - DocMemoSalvager
+    - DocMemoSupplyAssistant
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -111,6 +125,8 @@
     - DocDepartmentalEquipment
     # Memos
     - DocMemoRD
+    - DocMemoScientist
+    - DocMemoResearchAssistant
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -129,6 +145,8 @@
     - DocDepartmentalEquipment
     # Memos
     - DocMemoCE
+    - DocMemoEngineer
+    - DocMemoTechAssistant
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -147,6 +165,10 @@
     - DocDepartmentalEquipment
     # Memos
     - DocMemoCMO
+    - DocMemoDoctor
+    - DocMemoChemist
+    - DocMemoMedIntern
+    - DocMemoPsychologist
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -227,9 +249,20 @@
     - DocMemoGuard
     - DocMemoCadet
     - DocMemoCE
+    - DocMemoEngineer
+    - DocMemoTechAssistant
     - DocMemoCMO
+    - DocMemoDoctor
+    - DocMemoChemist
+    - DocMemoMedIntern
+    - DocMemoPsychologist
     - DocMemoQM
+    - DocMemoCargoTech
+    - DocMemoSalvager
+    - DocMemoSupplyAssistant
     - DocMemoRD
+    - DocMemoScientist
+    - DocMemoResearchAssistant
     - DocMemoHoP
     - DocMemoLawyer
     emagDocuments:

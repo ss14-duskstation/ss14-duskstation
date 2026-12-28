@@ -1,3 +1,16 @@
+# Dusk Note: The canonical order should be:
+# - CentComm
+# - Command
+# - Security
+# - Engineering
+# - Medical
+# - Supply
+# - Science
+# - Service
+# - Civilian/General
+# - Manager Wire
+# - E-Mag
+
 - type: documentCategory
 # Dusk Change Start - Admin > Command
   id: DocCatCommand
