@@ -70,7 +70,7 @@
   icon:
     sprite: _Funkystation/Interface/category_icons.rsi
     state: misc
-  priority: 999
+  priority: 800 # Dusk Change - 999 > 800
 
 # Only ever appears if the printer has been emagged
 - type: documentCategory
@@ -79,7 +79,7 @@
   icon:
     sprite: _Funkystation/Interface/category_icons.rsi
     state: syndicate
-  priority: 900
+  priority: 999 # Dusk Change - 900 > 999
   scrambleName: true
 
 # Only ever appears once the printer's manager wire has been cut

@@ -91,3 +91,44 @@
   category: DocCatSecurity
   paperPrototype: Paper
   contentFileName: Departmental_Equipment.txt
+
+# Memos
+- type: document
+  id: DocMemoWarden
+  name: doc-memo-warden-name
+  description: doc-warden-hos-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Memo_Warden.txt
+
+- type: document
+  id: DocMemoDetective
+  name: doc-memo-detective-name
+  description: doc-memo-detective-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Memo_Detective.txt
+
+- type: document
+  id: DocMemoGuard
+  name: doc-memo-guard-name
+  description: doc-memo-guard-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Memo_Guard.txt
+
+- type: document
+  id: DocMemoCadet
+  name: doc-memo-cadet-name
+  description: doc-memo-cadet-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Memo_Cadet.txt
+
+- type: document
+  id: DocMemoLawyer
+  name: doc-memo-lawyer-name
+  description: doc-memo-lawyer-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Memo_Lawyer.txt

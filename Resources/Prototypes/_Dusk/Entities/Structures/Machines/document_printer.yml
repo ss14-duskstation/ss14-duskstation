@@ -11,6 +11,7 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
+    # Security
     - DocDepartmentalEquipment
     - DocWardenArrest
     - DocWardenSentenceReport
@@ -19,7 +20,24 @@
     - DocSecPermit
     - DocSecPersonnelSearch
     - DocSecDepartmentSearch
+    # Unregulated
     - DocLizardScare
+    # Memos
+    - DocMemoCaptain
+    - DocMemoCO
+    - DocMemoXO
+    - DocMemoHoS
+    - DocMemoWarden
+    - DocMemoDetective
+    - DocMemoGuard
+    - DocMemoCadet
+    - DocMemoCE
+    - DocMemoCMO
+    - DocMemoQM
+    - DocMemoRD
+    - DocMemoHoP
+    - DocMemoLawyer
+    - FunkyDocMemoSyndicate
 
 # Command, mapped in Bridge
 - type: entity
@@ -31,9 +49,18 @@
     board: DocumentPrinterBridgeCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocCommandTest
+    # Memos
+    - DocMemoCaptain
+    - DocMemoCO
+    - DocMemoXO
+    - DocMemoHoS
+    - DocMemoCE
+    - DocMemoCMO
+    - DocMemoQM
+    - DocMemoRD
+    - DocMemoHoP
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
     - DocLizardScare
 
@@ -47,9 +74,9 @@
     board: DocumentPrinterHoPCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocHoPTest
+    - DocMemoHoP
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
     - DocLizardScare
 
@@ -64,6 +91,8 @@
   - type: DocumentPrinter
     availableDocuments:
     - DocDepartmentalEquipment
+    # Memos
+    - DocMemoQM
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -80,6 +109,8 @@
   - type: DocumentPrinter
     availableDocuments:
     - DocDepartmentalEquipment
+    # Memos
+    - DocMemoRD
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -96,6 +127,8 @@
   - type: DocumentPrinter
     availableDocuments:
     - DocDepartmentalEquipment
+    # Memos
+    - DocMemoCE
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -112,6 +145,8 @@
   - type: DocumentPrinter
     availableDocuments:
     - DocDepartmentalEquipment
+    # Memos
+    - DocMemoCMO
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -135,6 +170,7 @@
     - DocSecPersonnelSearch
     - DocSecDepartmentSearch
     - DocDepartmentalEquipment
+    - DocMemoWarden
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -150,7 +186,8 @@
     board: DocumentPrinterLawyerCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocLawyerTest
+    # Memos
+    - DocMemoLawyer
     emagDocuments:
     - DocSyndicateTest
     managerDocuments:
@@ -172,7 +209,7 @@
     managerDocuments:
     - DocLizardScare
 
-# Non-departmental Non-job documents; Public documents; Civ/Service documents
+# Non-departmental Non-job documents; Public documents; Civ/Service documents; Memos
 - type: entity
   parent: BaseDocumentPrinter
   id: DocumentPrinterPublic
@@ -180,8 +217,22 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocDepartmentalEquipment
+    # Memos
+    - DocMemoCaptain
+    - DocMemoCO
+    - DocMemoXO
+    - DocMemoHoS
+    - DocMemoWarden
+    - DocMemoDetective
+    - DocMemoGuard
+    - DocMemoCadet
+    - DocMemoCE
+    - DocMemoCMO
+    - DocMemoQM
+    - DocMemoRD
+    - DocMemoHoP
+    - DocMemoLawyer
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
     - DocLizardScare
