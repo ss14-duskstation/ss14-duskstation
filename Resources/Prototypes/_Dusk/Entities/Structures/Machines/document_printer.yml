@@ -20,8 +20,6 @@
     - DocSecPermit
     - DocSecPersonnelSearch
     - DocSecDepartmentSearch
-    # Unregulated
-    - DocLizardScare
     # Memos
     - DocMemoCaptain
     - DocMemoCO
@@ -60,6 +58,11 @@
     - DocMemoChaplain
     - DocMemoReporter
     - DocMemoPassenger
+    # Unregulated
+    - DocMemoError
+    - DocLizardScare
+    - DocMemoBorg
+    # E-Mag
     - FunkyDocMemoSyndicate
 
 # Command, mapped in Bridge
@@ -85,7 +88,9 @@
     emagDocuments:
     - FunkyDocMemoSyndicate
     managerDocuments:
+    - DocMemoError
     - DocLizardScare
+    - DocMemoBorg
 
 # HoP
 - type: entity
@@ -292,4 +297,6 @@
     emagDocuments:
     - FunkyDocMemoSyndicate
     managerDocuments:
+    - DocMemoError
     - DocLizardScare
+    - DocMemoBorg

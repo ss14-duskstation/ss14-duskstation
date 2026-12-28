@@ -19,6 +19,6 @@
   id: DocMemoResearchAssistant
   name: doc-memo-research-assistant-name
   description: doc-memo-research-assistant-desc
-  category: DocCat
+  category: DocCatScience
   paperPrototype: Paper
   contentFileName: Memo_ResearchAssistant.txt

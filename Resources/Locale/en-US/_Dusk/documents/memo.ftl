@@ -122,3 +122,8 @@ doc-memo-passenger-name = MEMO - Passenger
 doc-memo-passenger-desc = A memorandum template for Passenger use.
 
 # Unregulated Memos
+doc-memo-error-name = MEMO – {DEPT} %s
+doc-memo-error-desc = ERR: No file with that name could be found.
+
+doc-memo-borg-name = MEMO – Silicon
+doc-memo-borg-desc = NOTES: We are not giving robots personalized paperwork. DO NOT PUBLISH.
