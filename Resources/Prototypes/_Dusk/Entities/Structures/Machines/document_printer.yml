@@ -47,7 +47,19 @@
     - DocMemoScientist
     - DocMemoResearchAssistant
     - DocMemoHoP
+    - DocMemoBartender
+    - DocMemoChef
+    - DocMemoBotanist
+    - DocMemoServiceWorker
+    - DocMemoJanitor
+    - DocMemoMusician
+    - DocMemoClown
+    - DocMemoMime
     - DocMemoLawyer
+    - DocMemoLibrarian
+    - DocMemoChaplain
+    - DocMemoReporter
+    - DocMemoPassenger
     - FunkyDocMemoSyndicate
 
 # Command, mapped in Bridge
@@ -264,7 +276,19 @@
     - DocMemoScientist
     - DocMemoResearchAssistant
     - DocMemoHoP
+    - DocMemoBartender
+    - DocMemoChef
+    - DocMemoBotanist
+    - DocMemoServiceWorker
+    - DocMemoJanitor
+    - DocMemoMusician
+    - DocMemoClown
+    - DocMemoMime
     - DocMemoLawyer
+    - DocMemoLibrarian
+    - DocMemoChaplain
+    - DocMemoReporter
+    - DocMemoPassenger
     emagDocuments:
     - FunkyDocMemoSyndicate
     managerDocuments:

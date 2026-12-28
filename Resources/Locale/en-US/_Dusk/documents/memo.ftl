@@ -84,9 +84,41 @@ doc-memo-research-assistant-name = MEMO - Research Assistant
 doc-memo-research-assistant-desc = A memorandum template for Research Assistant use.
 
 # Service/Hospitality Memos
+doc-memo-bartender-name = MEMO - Bartender
+doc-memo-bartender-desc = A memorandum template for Bartender use.
+
+doc-memo-chef-name = MEMO - Chef
+doc-memo-chef-desc = A memorandum template for Chef use.
+
 doc-memo-botanist-name = MEMO - Botanist
 doc-memo-botanist-desc = A memorandum template for Botanist use.
 
+doc-memo-service-worker-name = MEMO - Service Worker
+doc-memo-service-worker-desc = A memorandum template for Service Worker use.
+
+doc-memo-janitor-name = MEMO - Janitor
+doc-memo-janitor-desc = A memorandum template for Janitor use.
+
+doc-memo-musician-name = MEMO - Musician
+doc-memo-musician-desc = A memorandum template for Musician use.
+
+doc-memo-clown-name = MEMO - Clown
+doc-memo-clown-desc = A memorandum template for Clown use.
+
+doc-memo-mime-name = MEMO - Mime
+doc-memo-mime-desc = A memorandum template for Mime use.
+
 # Civ/General Memos
+doc-memo-librarian-name = MEMO - Librarian
+doc-memo-librarian-desc = A memorandum template for Librarian use.
+
+doc-memo-chaplain-name = MEMO - Chaplain
+doc-memo-chaplain-desc = A memorandum template for Chaplain use.
+
+doc-memo-reporter-name = MEMO - Reporter
+doc-memo-reporter-desc = A memorandum template for Reporter use.
+
+doc-memo-passenger-name = MEMO - Passenger
+doc-memo-passenger-desc = A memorandum template for Passenger use.
 
 # Unregulated Memos
