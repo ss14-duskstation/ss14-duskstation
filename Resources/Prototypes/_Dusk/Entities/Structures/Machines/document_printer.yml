@@ -21,6 +21,16 @@
     - DocSecPersonnelSearch
     - DocSecDepartmentSearch
     # Memos
+    - DocMemoCentCommAdmiral
+    - DocMemoCentCommIntern
+    - DocMemoERTLeadership
+    - DocMemoERTSecurity
+    - DocMemoERTMedical
+    - DocMemoERTEngineering
+    - DocMemoERTChaplain
+    - DocMemoERTJanitorial
+    - DocMemoERTRose
+    - DocMemoERTDeathSquad
     - DocMemoCaptain
     - DocMemoCO
     - DocMemoXO

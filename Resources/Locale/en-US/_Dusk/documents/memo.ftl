@@ -1,6 +1,35 @@
-# Dusk Note: Heavily inspired by the txt for Forky memos
+# Dusk Note: Heavily inspired by and/or based on the txt for Forky memos
 
 # CentComm Memos
+doc-memo-cc-admiral-name = MEMO - CentComm Admiral
+doc-memo-cc-admiral-desc = A memorandum template for CentComm Admiral use only.
+
+doc-memo-cc-intern-name = MEMO - CentComm Intern
+doc-memo-cc-intern-desc = A memorandum template for CentComm Intern use only.
+
+doc-memo-ert-leader-name = MEMO - E.R.T. Leadership
+doc-memo-ert-leader-desc = A memorandum template for E.R.T. Leadership use only.
+
+doc-memo-ert-security-name = MEMO - E.R.T. Security
+doc-memo-ert-security-desc = A memorandum template for E.R.T. Security use only.
+
+doc-memo-ert-medical-name = MEMO - E.R.T. Medical
+doc-memo-ert-medical-desc = A memorandum template for E.R.T. Medical use only.
+
+doc-memo-ert-engineering-name = MEMO - E.R.T. Engineering
+doc-memo-ert-engineering-desc = A memorandum template for E.R.T. Engineering use only.
+
+doc-memo-ert-chaplain-name = MEMO - E.R.T. Chaplain
+doc-memo-ert-chaplain-desc = A memorandum template for E.R.T. Chaplain use only.
+
+doc-memo-ert-janitorial-name = MEMO - E.R.T. Janitorial
+doc-memo-ert-janitorial-desc = A memorandum template for E.R.T. Janitorial use only.
+
+doc-memo-ert-rose-name = MEMO - R.O.S.E.
+doc-memo-ert-rose-desc = A memorandum template for external R.O.S.E. use only.
+
+doc-memo-ert-deathsquad-name = MEMO - DeathSquad
+doc-memo-ert-deathsquad-desc = A memorandum template for DeathSquad use only.
 
 # Command Memos
 doc-memo-captain-name = MEMO - Captain
