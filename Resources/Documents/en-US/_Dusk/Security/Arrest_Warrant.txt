@@ -8,7 +8,7 @@
 [bold]Arrest Target:[/bold] [form]
 [bold]Reason:[/bold] [form]
 
-This Warrant grants any Member of Security the ability to enter any doors locked with the accesses below for the sole purpose of arresting the Arrest Target.
+This Warrant grants any Member of Security authority to enter any doors locked with the accesses below for the sole purpose of arresting the Arrest Target.
 
 [bold]Access Granted:[/bold]
   [bullet] [form]
