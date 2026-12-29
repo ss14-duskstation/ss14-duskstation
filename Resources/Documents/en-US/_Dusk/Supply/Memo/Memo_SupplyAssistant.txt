@@ -4,7 +4,7 @@
  [color=#0000]░[/color][color=#a66b33]█▀▀█[/color][color=#0000]░[/color]   [color=#a66b33][head=3]Supply Assistant Standard Memo[/head][/color]
  [color=#0000]░[/color][color=#a66b33]████[/color][color=#0000]░[/color]   [head=3]From:[/head] [signature].
 ───────────────────────────────────────
- [color=#a66b33][italic]"(witty supply assistant quip)"[/italic][/color]
+ [color=#a66b33][italic]"No, I don't know where your order is."[/italic][/color]
 ═══════════════════════════════════════[/color]
 
     [form]

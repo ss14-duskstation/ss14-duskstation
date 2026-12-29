@@ -4,7 +4,7 @@
  [color=#3cafd6]██████[/color]   [color=#3cafd6][head=3]Medical Doctor Standard Memo[/head][/color]
  [color=#0000]░░[/color][color=#3cafd6]██[/color][color=#0000]░░[/color]   [head=3]From:[/head] [signature].
 ───────────────────────────────────────
- [color=#3cafd6][italic]"(witty doctor quip here)"[/italic][/color]
+ [color=#3cafd6][italic]"First, do no harm."[/italic][/color]
 ═══════════════════════════════════════[/color]
 
     [form]

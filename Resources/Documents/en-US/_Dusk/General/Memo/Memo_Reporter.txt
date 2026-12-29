@@ -4,7 +4,7 @@
  [color=#0000]░[/color][color=#605d77]██▄█[/color][color=#0000]░░[/color]   [color=#605d77][head=3]Reporter Standard Memo[/head][/color]
  [color=#605d77]▄▄▄▄▄▄[/color][color=#0000]░[/color]   [head=3]From:[/head] [signature].
 ───────────────────────────────────────
- [color=#605d77][italic]"Breaking News! A memo has been made!"[/italic][/color]
+ [color=#605d77][italic]"Could I get an interview after this?"[/italic][/color]
 ═══════════════════════════════════════[/color]
 
     [form]
