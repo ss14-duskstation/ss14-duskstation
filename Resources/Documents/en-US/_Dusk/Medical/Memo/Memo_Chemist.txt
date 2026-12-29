@@ -4,7 +4,7 @@
  [color=#0000]░[/color][color=OrangeRed]▄▀▀▄[/color][color=#0000]░[/color]   [color=#3cafd6][head=3]Chemist Standard Memo[/head][/color]
  [color=OrangeRed]▀▄▄▄▄▀[/color]   [head=3]From:[/head] [signature].
 ───────────────────────────────────────
- [color=#3cafd6][italic]"(witty chemist quip here)"[/italic][/color]
+ [color=#3cafd6][italic]"Pills aren't candy."[/italic][/color]
 ═══════════════════════════════════════[/color]
 
     [form]
