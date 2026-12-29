@@ -1,15 +1,15 @@
 # Security
 doc-sec-person-search-name = Personnel Search Warrant
-doc-sec-person-search-desc = personnel search warrant description
+doc-sec-person-search-desc = Grant Security the authority to search someone.
 
 doc-sec-dept-search-name = Departmental Search Warrant
-doc-sec-dept-search-desc = departmental search warrant description
+doc-sec-dept-search-desc = Grant Security the authority to search a department.
 
 doc-sec-community-service-name = Community Service
-doc-sec-community-service-desc = community service document description
+doc-sec-community-service-desc = Store the terms of someone's Community Service.
 
 doc-warden-parole-name = Parole Warrant
-doc-warden-parole-desc = parole warrant description
+doc-warden-parole-desc = Store the term of an inmate's Parole.
 
 doc-warden-arrest-name = Arrest Warrant
 doc-warden-arrest-desc = Grant Security temporary access to arrest a specific crew member.
