@@ -135,7 +135,7 @@
     - DocMemoSalvager
     - DocMemoSupplyAssistant
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
     - DocLizardScare
 
@@ -155,7 +155,7 @@
     - DocMemoScientist
     - DocMemoResearchAssistant
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
     - DocLizardScare
 
@@ -175,7 +175,7 @@
     - DocMemoEngineer
     - DocMemoTechAssistant
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
     - DocLizardScare
 
@@ -197,7 +197,7 @@
     - DocMemoMedIntern
     - DocMemoPsychologist
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
     - DocLizardScare
 
@@ -221,7 +221,7 @@
     - DocDepartmentalEquipment
     - DocMemoWarden
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
     - DocLizardScare
 
@@ -238,7 +238,7 @@
     # Memos
     - DocMemoLawyer
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
     - DocLizardScare
 
@@ -252,9 +252,9 @@
     board: DocumentPrinterPsychCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocPsychTest
+    - DocMemoPsychologist
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
     - DocLizardScare
 
