@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.7
+  engineVersion: 276.0.10
   forkId: ""
   forkVersion: ""
-  time: 12/14/2026 22:47:33
-  entityCount: 15980
+  time: 12/30/2026 22:36:49
+  entityCount: 15984
 maps:
 - 126
 grids:
@@ -8656,7 +8656,7 @@ entities:
       pos: 31.5,-33.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -3731.8325
+      secondsUntilStateChange: -4588.3125
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -43417,7 +43417,7 @@ entities:
       pos: 59.5,39.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -27966.205
+      secondsUntilStateChange: -28822.686
       state: Closing
 - proto: CurtainsWhiteOpen
   entities:
@@ -43480,8 +43480,7 @@ entities:
   - uid: 316
     components:
     - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 11.493689,4.5440345
+      pos: 11.564739,4.4980755
       parent: 2
 - proto: DefaultStationBeaconAI
   entities:
@@ -46830,6 +46829,69 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 5.5,0.5
       parent: 2
+- proto: DocumentPrinterBridge
+  entities:
+  - uid: 14753
+    components:
+    - type: Transform
+      pos: 30.5,48.5
+      parent: 2
+- proto: DocumentPrinterEngi
+  entities:
+  - uid: 15981
+    components:
+    - type: Transform
+      pos: 15.5,-28.5
+      parent: 2
+- proto: DocumentPrinterHoP
+  entities:
+  - uid: 4984
+    components:
+    - type: Transform
+      pos: 15.5,-5.5
+      parent: 2
+- proto: DocumentPrinterLawyer
+  entities:
+  - uid: 304
+    components:
+    - type: Transform
+      pos: -3.5,-12.5
+      parent: 2
+- proto: DocumentPrinterMedical
+  entities:
+  - uid: 14574
+    components:
+    - type: Transform
+      pos: 63.5,0.5
+      parent: 2
+- proto: DocumentPrinterPublic
+  entities:
+  - uid: 4017
+    components:
+    - type: Transform
+      pos: 19.5,15.5
+      parent: 2
+- proto: DocumentPrinterScience
+  entities:
+  - uid: 108
+    components:
+    - type: Transform
+      pos: 58.5,20.5
+      parent: 2
+- proto: DocumentPrinterSupply
+  entities:
+  - uid: 15984
+    components:
+    - type: Transform
+      pos: 19.5,24.5
+      parent: 2
+- proto: DocumentPrinterWarden
+  entities:
+  - uid: 15983
+    components:
+    - type: Transform
+      pos: 40.5,26.5
+      parent: 2
 - proto: DogBed
   entities:
   - uid: 767
@@ -47868,20 +47930,8 @@ entities:
     - type: Transform
       pos: 30.5,42.5
       parent: 2
-- proto: filingCabinetDrawer
-  entities:
-  - uid: 14574
-    components:
-    - type: Transform
-      pos: 58.5,20.5
-      parent: 2
 - proto: filingCabinetDrawerRandom
   entities:
-  - uid: 108
-    components:
-    - type: Transform
-      pos: -3.5,-12.5
-      parent: 2
   - uid: 5046
     components:
     - type: Transform
@@ -47897,18 +47947,8 @@ entities:
     - type: Transform
       pos: 73.5,-0.5
       parent: 2
-  - uid: 14753
-    components:
-    - type: Transform
-      pos: 19.5,24.5
-      parent: 2
 - proto: filingCabinetRandom
   entities:
-  - uid: 4017
-    components:
-    - type: Transform
-      pos: 15.5,-5.5
-      parent: 2
   - uid: 15479
     components:
     - type: Transform
@@ -49278,7 +49318,7 @@ entities:
       pos: 26.5,37.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -75259.984
+      secondsUntilStateChange: -76116.46
       state: Closing
   - uid: 9362
     components:
@@ -50512,7 +50552,7 @@ entities:
   - uid: 4987
     components:
     - type: Transform
-      pos: 30.4376,48.510555
+      pos: 29.738468,48.716812
       parent: 2
 - proto: FlashlightLantern
   entities:
@@ -72124,7 +72164,7 @@ entities:
       pos: 12.5,12.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -13431.9375
+      secondsUntilStateChange: -14288.417
       state: Closing
   - uid: 5750
     components:
@@ -72485,11 +72525,11 @@ entities:
       parent: 2
     - type: Fixtures
       fixtures: {}
-  - uid: 15422
+  - uid: 15982
     components:
     - type: Transform
       rot: 3.141592653589793 rad
-      pos: 15.5,-29.5
+      pos: 16.5,-29.5
       parent: 2
     - type: Fixtures
       fixtures: {}
@@ -74879,7 +74919,7 @@ entities:
   - uid: 312
     components:
     - type: Transform
-      pos: 11.095052,4.613485
+      pos: 11.116822,4.5940814
       parent: 2
   - uid: 4413
     components:
@@ -74915,7 +74955,7 @@ entities:
   - uid: 11977
     components:
     - type: Transform
-      pos: 10.85696,4.4728694
+      pos: 10.939739,4.477228
       parent: 2
   - uid: 11978
     components:
@@ -89300,11 +89340,6 @@ entities:
     - type: Transform
       pos: 29.5,48.5
       parent: 2
-  - uid: 4984
-    components:
-    - type: Transform
-      pos: 30.5,48.5
-      parent: 2
   - uid: 4985
     components:
     - type: Transform
@@ -89484,11 +89519,6 @@ entities:
     - type: Transform
       pos: 13.5,4.5
       parent: 2
-  - uid: 304
-    components:
-    - type: Transform
-      pos: 11.5,4.5
-      parent: 2
   - uid: 305
     components:
     - type: Transform
@@ -89662,6 +89692,11 @@ entities:
     components:
     - type: Transform
       pos: -1.5,-15.5
+      parent: 2
+  - uid: 15422
+    components:
+    - type: Transform
+      pos: 11.5,4.5
       parent: 2
 - proto: TargetClown
   entities:
