@@ -26,6 +26,11 @@
       path: /Audio/Effects/unwrap.ogg
   - type: Sprite
     sprite: Objects/Misc/monkeycube.rsi
+# Dusk Start - Adds tag for animal cube bounty
+  - type: Tag
+    tags:
+    - AnimalCube
+# Dusk End - Adds tag for animal cube bounty
 
 - type: entity
   parent: BaseWrappedCube

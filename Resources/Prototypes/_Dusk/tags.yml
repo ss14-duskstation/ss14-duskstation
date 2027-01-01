@@ -30,3 +30,10 @@
 # IPC Mask Tag for smoking
 - type: Tag
   id: IPCMaskWearable
+
+# Cargo Bounty Tags
+- type: Tag
+  id: AnimalCube
+
+- type: Tag
+  id: InorganicCube

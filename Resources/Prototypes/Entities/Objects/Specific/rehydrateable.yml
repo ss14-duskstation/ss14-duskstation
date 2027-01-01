@@ -67,6 +67,7 @@
   - type: Tag
     tags:
     - Meat
+    - AnimalCube #Dusk - For Animal Cube Bounty
 
 - type: entity
   parent: RehydratableAnimalCube
