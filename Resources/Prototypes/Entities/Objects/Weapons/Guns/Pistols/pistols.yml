@@ -266,3 +266,4 @@
         whitelist:
           tags:
             - CartridgeMagnum
+            - GaussCartridgeMagnum # Dusk - Allow N1984 to shoot Gauss rounds

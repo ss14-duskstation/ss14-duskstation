@@ -1,0 +1,10 @@
+- type: entity
+  parent: BaseCartridgeHeavyRifle
+  id: CartridgeMachinePistol
+  name: bullet (7mm auto)
+  components:
+  - type: Tag
+    tags:
+    - CartridgeMachinePistol
+  - type: CartridgeAmmo
+    proto: BulletMachinePistol

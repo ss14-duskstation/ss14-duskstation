@@ -1,0 +1,16 @@
+- type: loadout
+  id: DetectiveFirearmWeaponRevolverInspector
+  equipment:
+    pocket2: WeaponRevolverInspector
+
+- type: loadout
+  id: DetectiveFirearmWeaponRevolverSleuth
+  equipment:
+    pocket2: WeaponRevolverSleuth
+
+# Ammo
+- type: loadout
+  id: DetectiveFirearmSpeedLoaderMagnumGauss
+  storage:
+    back:
+    - SpeedLoaderMagnumGauss

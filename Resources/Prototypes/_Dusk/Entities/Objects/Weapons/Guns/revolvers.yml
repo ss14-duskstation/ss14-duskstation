@@ -1,0 +1,42 @@
+# Security Service Revolver
+- type: entity
+  parent: [BaseWeaponRevolver, BaseSecurityContraband]
+  id: WeaponRevolverSecurity
+  name: Fife M2198
+  description: its a revolver for security guards. sidegrade for the mk58
+  components:
+  - type: Gun
+    selectedMode: SemiAuto
+    fireRate: 2.2
+    availableModes:
+    - SemiAuto
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Revolvers/inspector.rsi
+  - type: Clothing
+    sprite: Objects/Weapons/Guns/Revolvers/inspector.rsi
+  - type: Item
+    storedOffset: 0,-2
+  - type: StealTarget
+    stealGroup: OfficerHandgun
+
+# Detective Gauss Revolver
+- type: entity
+  parent: WeaponRevolverInspector
+  id: WeaponRevolverSleuth
+  name: Sleuth
+  description: A gauss revolver popular amongst Private Eyes. Slightly less available than the Inspector. Only takes .45 Magnum Gauss ammo.
+  components:
+  - type: RevolverAmmoProvider
+    whitelist:
+      tags:
+        - GaussCartridgeMagnum
+        - GaussSpeedLoaderMagnum
+    proto: CartridgeMagnumGauss
+    capacity: 6
+    chambers: [ True, True, True, True, True, True ]
+    ammoSlots: [ null, null, null, null, null, null ]
+  - type: Gun
+    selectedMode: SemiAuto
+    fireRate: 2
+    availableModes:
+    - SemiAuto
