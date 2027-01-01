@@ -4,8 +4,8 @@ meta:
   engineVersion: 276.0.10
   forkId: ""
   forkVersion: ""
-  time: 12/30/2026 22:22:13
-  entityCount: 16085
+  time: 01/01/2027 17:45:02
+  entityCount: 16084
 maps:
 - 1
 grids:
@@ -14746,7 +14746,7 @@ entities:
   - uid: 1481
     components:
     - type: Transform
-      pos: -27.461958,20.572939
+      pos: -38.33251,22.802153
       parent: 2
 - proto: BoxFolderBlack
   entities:
@@ -14802,10 +14802,10 @@ entities:
       parent: 2
 - proto: BoxHandcuff
   entities:
-  - uid: 1490
+  - uid: 13768
     components:
     - type: Transform
-      pos: -27.571333,20.135439
+      pos: -27.195509,20.781488
       parent: 2
 - proto: BoxLatexGloves
   entities:
@@ -44912,10 +44912,10 @@ entities:
       parent: 2
 - proto: DocumentPrinterWarden
   entities:
-  - uid: 7316
+  - uid: 11530
     components:
     - type: Transform
-      pos: -25.5,19.5
+      pos: -27.5,19.5
       parent: 2
 - proto: DogBed
   entities:
@@ -88929,10 +88929,10 @@ entities:
       parent: 2
 - proto: SpawnPointWardenWeapon
   entities:
-  - uid: 11530
+  - uid: 1490
     components:
     - type: Transform
-      pos: -27.5,19.5
+      pos: -26.5,20.5
       parent: 2
 - proto: SpawnVendingMachineRestockFoodDrink
   entities:
@@ -91585,11 +91585,6 @@ entities:
     components:
     - type: Transform
       pos: -26.5,15.5
-      parent: 2
-  - uid: 13768
-    components:
-    - type: Transform
-      pos: -27.5,19.5
       parent: 2
   - uid: 13769
     components:
@@ -103142,6 +103137,11 @@ entities:
       parent: 2
 - proto: WeaponCapacitorRecharger
   entities:
+  - uid: 7316
+    components:
+    - type: Transform
+      pos: -27.5,20.5
+      parent: 2
   - uid: 15949
     components:
     - type: Transform
@@ -103174,11 +103174,6 @@ entities:
     components:
     - type: Transform
       pos: -38.5,22.5
-      parent: 2
-  - uid: 15955
-    components:
-    - type: Transform
-      pos: -27.5,19.5
       parent: 2
 - proto: WeaponEnergyTurretAI
   entities:

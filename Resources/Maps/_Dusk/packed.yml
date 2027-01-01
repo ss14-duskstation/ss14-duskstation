@@ -4,7 +4,7 @@ meta:
   engineVersion: 276.0.10
   forkId: ""
   forkVersion: ""
-  time: 12/30/2026 22:36:49
+  time: 01/01/2027 17:48:36
   entityCount: 15984
 maps:
 - 126
@@ -8656,7 +8656,7 @@ entities:
       pos: 31.5,-33.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -4588.3125
+      secondsUntilStateChange: -4787.691
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -42033,11 +42033,10 @@ entities:
       parent: 2
 - proto: ComfyChair
   entities:
-  - uid: 303
+  - uid: 302
     components:
     - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 12.5,4.5
+      pos: 13.5,4.5
       parent: 2
   - uid: 2337
     components:
@@ -43417,7 +43416,7 @@ entities:
       pos: 59.5,39.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -28822.686
+      secondsUntilStateChange: -29022.064
       state: Closing
 - proto: CurtainsWhiteOpen
   entities:
@@ -46869,7 +46868,7 @@ entities:
   - uid: 4017
     components:
     - type: Transform
-      pos: 19.5,15.5
+      pos: 12.5,3.5
       parent: 2
 - proto: DocumentPrinterScience
   entities:
@@ -49318,7 +49317,7 @@ entities:
       pos: 26.5,37.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -76116.46
+      secondsUntilStateChange: -76315.836
       state: Closing
   - uid: 9362
     components:
@@ -72164,7 +72163,7 @@ entities:
       pos: 12.5,12.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -14288.417
+      secondsUntilStateChange: -14487.796
       state: Closing
   - uid: 5750
     components:
@@ -89514,11 +89513,6 @@ entities:
       parent: 2
 - proto: TableWood
   entities:
-  - uid: 302
-    components:
-    - type: Transform
-      pos: 13.5,4.5
-      parent: 2
   - uid: 305
     components:
     - type: Transform
@@ -89533,6 +89527,12 @@ entities:
     components:
     - type: Transform
       pos: 8.5,3.5
+      parent: 2
+  - uid: 309
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: 13.5,3.5
       parent: 2
   - uid: 2272
     components:
@@ -90450,7 +90450,7 @@ entities:
   - uid: 7770
     components:
     - type: Transform
-      pos: 13.5,3.5
+      pos: 11.5,3.5
       parent: 2
 - proto: VendingMachineDetDrobe
   entities:
@@ -103360,11 +103360,11 @@ entities:
       parent: 2
 - proto: WindowFrostedDirectional
   entities:
-  - uid: 309
+  - uid: 303
     components:
     - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 13.5,4.5
+      rot: -1.5707963267948966 rad
+      pos: 12.5,3.5
       parent: 2
   - uid: 2366
     components:
@@ -103400,7 +103400,7 @@ entities:
     components:
     - type: Transform
       rot: 3.141592653589793 rad
-      pos: 12.5,4.5
+      pos: 13.5,4.5
       parent: 2
   - uid: 7772
     components:
