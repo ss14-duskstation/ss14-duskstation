@@ -200,24 +200,30 @@
 
 
 - type: entity
-  name: chicken
-  parent: SimpleMobBase
+  # Start Dusk Change: imp animal husbandry
+  #name: chicken
+  #parent: SimpleMobBase
+  name: hen # Imp
+  parent: [ BaseMobVegetarian, SimpleMobBase ] # Impstation - Animal Husbandry Rewrite
+  # End Dusk Change
   id: MobChicken
   description: Comes before an egg, and IS a dinosaur!
   components:
   - type: Sprite
     drawdepth: Mobs
     layers:
-    - map: ["enum.DamageStateVisualLayers.Base", "movement"]
-      state: chicken-0
-      sprite: Mobs/Animals/chicken.rsi
+    # Start Dusk Change: imp chicken resprite
+    - map: ["enum.DamageStateVisualLayers.Base", "movement"] # IMP, added ", "movement"" which should have been there??? but wasn't??????????
+      state: chicken # Impstation: Chicken Resprite
+      sprite: _Impstation/Mobs/Animals/Livestock/Chickens/hen-white.rsi # Impstation: Chicken Resprite
+    # End Dusk Change
   - type: SpriteMovement
     movementLayers:
       movement:
-        state: chicken-moving-0
+        state: chicken-moving  # Dusk Change: Impstation: Chicken Resprite
     noMovementLayers:
       movement:
-        state: chicken-0
+        state: chicken # Dusk Change: Impstation: Chicken Resprite
   - type: Fixtures
     fixtures:
       fix1:
@@ -237,26 +243,28 @@
     - DoorBumpOpener
     - Chicken
     - VimPilot
-  - type: Reproductive
-    breedChance: 0.05
-    birthPopup: reproductive-laid-egg-popup
-    makeOffspringInfant: false
-    partnerWhitelist:
-      tags:
-      - Chicken
-    offspring:
-    - id: FoodEggChickenFertilized
-      maxAmount: 3
+  # Start Dusk Change: imp animal husbandry
+  # - type: Reproductive    Imp 
+  #   breedChance: 0.05     Replaced by ImpReproductive
+  #   birthPopup: reproductive-laid-egg-popup
+  #   makeOffspringInfant: false
+  #   partnerWhitelist:
+  #     tags:
+  #     - Chicken
+  #   offspring:
+  #   - id: FoodEggChickenFertilized
+  #     maxAmount: 3
+  # End Dusk Change
   - type: ReproductivePartner
   - type: Appearance
   - type: DamageStateVisuals
     states:
       Alive:
-        Base: chicken-0
+        Base: chicken # Dusk Change: Impstation: Chicken Resprite
       Critical:
-        Base: dead-0
+        Base: dead # Dusk Change: Impstation: Chicken Resprite
       Dead:
-        Base: dead-0
+        Base: dead # Dusk Change: Impstation: Chicken Resprite
   - type: Butcherable
     spawned:
     - id: FoodMeatChicken
@@ -273,9 +281,11 @@
       reagents:
       - ReagentId: Blood
         Quantity: 100
-  - type: EggLayer
-    eggSpawn:
-    - id: FoodEgg
+  # Start Dusk Change: Replaced by imp animal husbandry mechanics
+  #- type: EggLayer
+  #  eggSpawn:
+  #  - id: FoodEgg
+  # End Dusk Change
   - type: ExaminableHunger
   - type: ReplacementAccent
     accent: chicken
@@ -284,6 +294,19 @@
   - type: NpcFactionMember
     factions:
     - Passive
+  # Start Dusk Change: imp animal husbandry
+  - type: HTN
+    rootTask:
+      task: PassiveLivestockCompound
+  - type: ImpReproductive
+    hungerPerBirth: 25
+    pregnancyLength: 150
+    sex: Female
+    breedPrototype: HenSettings
+  - type: Grammar
+    attributes:
+      gender: female    
+  # End Dusk Change
 
 - type: entity
   parent: MobChicken
@@ -292,23 +315,30 @@
   - type: Sprite
     layers:
     - map: ["enum.DamageStateVisualLayers.Base", "movement"]
-      state: chicken-1
-      sprite: Mobs/Animals/chicken.rsi
+      state: chicken # Dusk Change: Impstation: Chicken Resprite
+      sprite: _Impstation/Mobs/Animals/Livestock/Chickens/hen-brown.rsi # Dusk Change: Impstation: Chicken Resprite
   - type: SpriteMovement
     movementLayers:
       movement:
-        state: chicken-moving-1
+        state: chicken-moving # Dusk Change: Impstation: Chicken Resprite
     noMovementLayers:
       movement:
-        state: chicken-1
+        state: chicken # Dusk Change: Impstation: Chicken Resprite
   - type: DamageStateVisuals
     states:
       Alive:
-        Base: chicken-1
+        Base: chicken # Dusk Change: Impstation: Chicken Resprite
       Critical:
-        Base: dead-1
+        Base: dead # Dusk Change: Impstation: Chicken Resprite
       Dead:
-        Base: dead-1
+        Base: dead # Dusk Change: Impstation: Chicken Resprite
+  # Start Dusk Change: imp animal husbandry
+  - type: ImpReproductive
+    hungerPerBirth: 25
+    pregnancyLength: 150
+    sex: Female
+    breedPrototype: HenBrownSettings
+  # End Dusk Change
 
 - type: entity
   parent: MobChicken
@@ -317,39 +347,72 @@
   - type: Sprite
     layers:
     - map: ["enum.DamageStateVisualLayers.Base", "movement"]
-      state: chicken-2
-      sprite: Mobs/Animals/chicken.rsi
+      # Start Dusk Change: imp chicken resprite
+      state: chicken # Impstation: Chicken Resprite
+      sprite: _Impstation/Mobs/Animals/Livestock/Chickens/hen-brahma.rsi # Impstation: Chicken Resprite
+      # End Dusk Change
   - type: SpriteMovement
     movementLayers:
       movement:
-        state: chicken-moving-2
+        state: chicken-moving # Dusk Change: Impstation: Chicken Resprite
     noMovementLayers:
       movement:
-        state: chicken-2
+        state: chicken # Dusk Change: Impstation: Chicken Resprite
   - type: DamageStateVisuals
     states:
       Alive:
-        Base: chicken-2
+        Base: chicken # Dusk Change: Impstation: Chicken Resprite
       Critical:
-        Base: dead-2
+        Base: dead # Dusk Change: Impstation: Chicken Resprite
       Dead:
-        Base: dead-2
+        Base: dead # Dusk Change: Impstation: Chicken Resprite
+  # Start Dusk Change: imp animal husbandry
+  - type: ImpReproductive
+    hungerPerBirth: 25
+    pregnancyLength: 150
+    sex: Female
+    breedPrototype: HenBrahmaSettings
+  # End Dusk Change
 
 - type: entity
   id: FoodEggChickenFertilized
   parent: FoodEgg
-  suffix: Fertilized, Chicken
+  suffix: Fertilized, Hen # Dusk Change: Imp Edit, replace Chicken with Hen
   components:
-  - type: TimedSpawner
-    prototypes:
-    - MobChicken
-    - MobChicken1
-    - MobChicken2
-    intervalSeconds: 20
-    minimumEntitiesSpawned: 1
-    maximumEntitiesSpawned: 1
-  - type: TimedDespawn #delete the egg after the chicken spawns
-    lifetime: 21
+  # Start Dusk Change: imp animal husbandry
+  #- type: Timer
+  #- type: TimedSpawner
+  #  prototypes:
+  #  - MobChicken
+  #  - MobChicken1
+  #  - MobChicken2
+  #  intervalSeconds: 20
+  #  minimumEntitiesSpawned: 1
+  #  maximumEntitiesSpawned: 1
+  #- type: TimedDespawn #delete the egg after the chicken spawns
+  #  lifetime: 21
+  - type: Sprite
+    sprite: _Impstation/Objects/Consumable/Food/Ingredients/eggs.rsi
+    layers:
+      - state: henEgg
+        map: [ "enum.DamageStateVisualLayers.Base" ]
+  - type: Icon
+    state: henEgg
+    sprite: _Impstation/Objects/Consumable/Food/Ingredients/eggs.rsi
+  - type: Gestating
+    deleteSelfOnSpawn: true
+    entityToSpawn: MobHenChick
+  - type: Tag
+    tags:
+    - Egg
+    - Meat
+    - Incubated
+  - type: Incubatable
+  - type: RandomSprite
+    available:
+      - enum.DamageStateVisualLayers.Base:
+          henEgg: ""
+  # End Dusk Change
 
 - type: entity
   name: cockroach
@@ -866,7 +929,7 @@
 
 - type: entity
   name: cow
-  parent: [ SimpleMobBase, BaseMobRuminant ]
+  parent: [ BaseMobRuminant, SimpleMobBase ] # Dusk Change: Swap parents to restore ruminant stomach
   id: MobCow
   description: Moo.
   components:
@@ -880,12 +943,14 @@
     tags:
     - DoorBumpOpener
     - Cow
-  - type: Reproductive
-    partnerWhitelist:
-      tags:
-      - Cow
-    offspring:
-    - id: MobCow
+  # Start Dusk Change: Replaced with imp animal husbandry mechanics
+  # - type: Reproductive Imp remove
+  #   partnerWhitelist:
+  #     tags:
+  #     - Cow
+  #   offspring:
+  #   - id: MobCow
+  # End Dusk Change
   - type: ReproductivePartner
   - type: Physics
   - type: Fixtures
@@ -939,13 +1004,24 @@
   - type: NpcFactionMember
     factions:
     - Passive
-  - type: HTN
-    rootTask:
-      task: RuminantCompound
+  # Start Dusk Change: Replaced by imp animal husbandry mechanics
+  #- type: HTN
+  #  rootTask:
+  #    task: RuminantCompound
+  # End Dusk Change
   - type: GuideHelp
     guides:
     - Chef
     - FoodRecipes
+  # Start Dusk Change: imp animal husbandry
+  - type: ImpReproductive
+    hungerPerBirth: 50
+    sex: Female
+    breedPrototype: CowSettings
+  - type: HTN
+    rootTask:
+      task: PassiveLivestockCompound
+  # End Dusk Change
 
 - type: entity
   name: crab
@@ -1017,7 +1093,7 @@
 
 - type: entity
   name: goat
-  parent: [ SimpleMobBase, BaseMobRuminant ]
+  parent: [ BaseMobRuminant, SimpleMobBase ] # Dusk Change: Swap parents to restore ruminant stomach
   id: MobGoat
   description: Her spine consists of long sharp segments, no wonder she is so grumpy.
   components:
@@ -1026,7 +1102,7 @@
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
       state: goat
-      sprite: Mobs/Animals/goat.rsi
+      sprite: _Impstation/Mobs/Animals/Livestock/goat.rsi # Dusk Change: imp goat resprite
   - type: Fixtures
     fixtures:
       fix1:
@@ -1044,13 +1120,15 @@
     - ClothMade
     - DoorBumpOpener
     - Goat
-  - type: Reproductive
-    partnerWhitelist:
-      tags:
-      - Goat
-    offspring:
-    - id: MobGoat
-  - type: ReproductivePartner
+  # Start Dusk Change: Replaced by imp animal husbandry mechanics
+  #- type: Reproductive Imp, replaced by ImpReproductive
+  #  partnerWhitelist:
+  #    tags:
+  #    - Goat
+  #  offspring:
+  #  - id: MobGoat
+  #- type: ReproductivePartner
+  # End Dusk Change
   - type: Appearance
   - type: DamageStateVisuals
     states:
@@ -1114,7 +1192,14 @@
   - type: FactionException
   - type: HTN
     rootTask:
-      task: RuminantHostileCompound
+      task: PassiveLivestockCompound # Dusk Change: RuminantHostileCompound -> PassiveLivestockCompound | imp animal husbandry
+  # Start Dusk Change: imp animal husbandry
+  - type: ImpReproductive
+    hungerPerBirth: 30
+    pregnancyLength: 240
+    sex: Female
+    breedPrototype: GoatSettings
+  # End Dusk Change
 
 # Note that we gotta make this bitch vomit someday when you feed it anthrax or sumthin. Needs to be a small item thief too and aggressive if attacked.
 - type: entity
@@ -1913,6 +1998,14 @@
     sound:
       collection: WeakHit
 # End of Harmony Change
+  # Start Dusk Change: imp animal husbandry
+  - type: ImpReproductive
+    hungerPerBirth: 20
+    sex: none  
+    breedPrototype: MouseSettings
+    pregnancyLength: 30
+    maxBreedDamage: 5
+  # End Dusk Change
 
 - type: entity
   parent: MobMouse
@@ -3601,7 +3694,7 @@
 
 - type: entity
   name: pig
-  parent: [SimpleMobBase, StripableInventoryBase]
+  parent: [SimpleMobBase, StripableInventoryBase, BaseMobOmnivore ] # Dusk Change: Added BaseMobOmnivore | Impstation - Animal Husbandry Rewrite
   id: MobPig
   description: Oink.
   components:
@@ -3610,7 +3703,7 @@
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
       state: pig
-      sprite: Mobs/Animals/pig.rsi
+      sprite: _Impstation/Mobs/Animals/Livestock/pig.rsi # Dusk Change: imp pig resprite
   - type: Fixtures
     fixtures:
       fix1:
@@ -3630,12 +3723,14 @@
     - DoorBumpOpener
     - Pig
     - VimPilot
-  - type: Reproductive
-    partnerWhitelist:
-      tags:
-      - Pig
-    offspring:
-    - id: MobPig
+  # Start Dusk Change: Replaced by imp animal husbandry mechanics
+  #- type: Reproductive IMP, replaced by ImpReproductive
+  #  partnerWhitelist:
+  #    tags:
+  #    - Pig
+  #  offspring:
+  #  - id: MobPig
+  # End Dusk Change
   - type: ReproductivePartner
   - type: DamageStateVisuals
     states:
@@ -3651,7 +3746,7 @@
       amount: 6
   - type: Grammar
     attributes:
-      gender: epicene
+      gender: female
   - type: InteractionPopup
     successChance: 0.7
     interactSuccessString: petting-success-pig
@@ -3668,7 +3763,15 @@
     - Passive
   - type: HTN
     rootTask:
-      task: RuminantCompound
+      task: PassiveLivestockCompound # Dusk Change: RuminantCompound -> PassiveLivestockCompound | imp animal husbandry
+  # Start Dusk Change: imp animal husbandry
+  - type: ExaminableHunger
+  - type: ImpReproductive
+    hungerPerBirth: 50
+    pregnancyLength: 200
+    sex: Female
+    breedPrototype: PigSettings
+  # End Dusk Change
 
 - type: entity
   name: diona nymph

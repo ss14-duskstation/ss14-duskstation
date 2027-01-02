@@ -590,6 +590,13 @@
     tags:
     - CannotSuicide
     - VimPilot
+  # Start Dusk Change: imp pig resprite; Alexander still uses old sprite.
+  - type: Sprite
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: pig
+      sprite: Mobs/Animals/pig.rsi
+  # End Dusk Change
 
 - type: entity
   name: Renault
