@@ -20,14 +20,13 @@
       params:
         volume: -3
     damage:
-      groups:
-        Brute: 3
+      types:
+        Piercing: 3
   - type: Wieldable
   - type: IncreaseDamageOnWield
     damage:
-      groups:
-        Brute: 3
       types:
+        Piercing: 3
         Structural: 30
   - type: Item
     size: Normal
@@ -51,13 +50,12 @@
   - type: MeleeWeapon
     attackRate: 1.5
     damage:
-      groups:
-        Brute: 6
+      types:
+        Piercing: 6
   - type: IncreaseDamageOnWield
     damage:
-      groups:
-        Brute: 6
       types:
+        Piercing: 6
         Structural: 30
   - type: Item
     sprite: _Dusk/Objects/Weapons/Melee/pickaxe_ultralight.rsi

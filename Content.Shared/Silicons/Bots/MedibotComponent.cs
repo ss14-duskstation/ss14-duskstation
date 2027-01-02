@@ -45,6 +45,7 @@ public sealed partial class MedibotTreatment
     [DataField(required: true)]
     public FixedPoint2 Quantity;
 
+    // Start Dusk Change: Restore medibot damage limits
     /// <summary>
     /// Do nothing when the patient is at or below this total damage.
     /// When null this will inject meds into completely healthy patients.
@@ -67,4 +68,5 @@ public sealed partial class MedibotTreatment
     {
         return (MaxDamage == null || damage < MaxDamage) && (MinDamage == null || damage > MinDamage);
     }
+    // End Dusk Change
 }

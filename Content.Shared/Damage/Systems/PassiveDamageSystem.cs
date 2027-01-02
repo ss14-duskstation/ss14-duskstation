@@ -35,8 +35,10 @@ public sealed class PassiveDamageSystem : EntitySystem
             if (comp.NextDamage > curTime)
                 continue;
 
-            if (comp.DamageCap != 0 && damage.TotalDamage >= comp.DamageCap)
+            // Start Dusk Change: Readd damage cap
+            if (comp.DamageCap != 0 && _damageable.GetTotalDamage(uid) >= comp.DamageCap)
                 continue;
+            // End Dusk Change
 
             // Set the next time they can take damage
             comp.NextDamage = curTime + TimeSpan.FromSeconds(1f);
