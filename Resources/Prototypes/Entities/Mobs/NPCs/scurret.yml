@@ -155,6 +155,10 @@
     - AnomalyHost
   - type: Puller # Dusk Change: Scurrets pull with their tails
     faceTowards: false
+# Dusk Change Start - Funky - DuoEmote system + Tail Slap emote
+  - type: DuoEmote
+  - type: TailDuoEmote
+# Dusk Change End - Funky - DuoEmote system + Tail Slap emote
 
 # Spawnable scurrets have a random name and colour.
 

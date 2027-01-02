@@ -272,6 +272,7 @@
     damage:
       types:
         Slash: 5 # Reduce?
+  - type: TailDuoEmote # Dusk Change - Funky Change -Tail Slap Emote
   # Start Dusk Change: starcup footprints
   - type: FootprintOwner
     footprint: lizardFootprint
