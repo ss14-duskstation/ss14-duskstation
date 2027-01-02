@@ -151,6 +151,7 @@
 
 - type: roleLoadout
   id: JobChaplain
+  canCustomizeName: true
   groups:
   - GroupTankHarness
   - ChaplainHead
@@ -618,6 +619,8 @@
   - GroupTankHarness
   - HeadsetsService # Dusk Change - Headsets
   - ReporterJumpsuit
+  - ReporterHead
+  - ReporterOuterClothing
   - CommonBackpack
   - ReporterPDA # Dusk Change: PDA
   - Glasses

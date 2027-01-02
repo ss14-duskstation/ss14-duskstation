@@ -35,7 +35,6 @@ public sealed class PaperSystem : EntitySystem
     [Dependency] private readonly SharedUserInterfaceSystem _uiSystem = default!;
     [Dependency] private readonly MetaDataSystem _metaSystem = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private IdentitySystem _identitySystem = default!; // Dusk Change - RMC/Forky - Fillable Paperwork
     [Dependency] private SharedIdCardSystem _idCard = default!; // Dusk Change - RMC/Forky - Fillable Paperwork
     [Dependency] private SharedMindSystem _mind = default!; // Dusk Change - RMC/Forky - Fillable Paperwork
     [Dependency] private SharedRoleSystem _role = default!; // Dusk Change - RMC/Forky - Fillable Paperwork

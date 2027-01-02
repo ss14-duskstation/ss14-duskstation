@@ -175,7 +175,7 @@
   - AppearanceVox
   - BaseSpeciesMobOrganic
   id: MobVox
-  name: Uristititi McVox
+  name: Urist McVox
   components:
   - type: Damageable
     damageModifierSet: Vox
@@ -276,6 +276,7 @@
   - type: FootprintOwner
     footprint: lizardFootprint
   # End Dusk Change
+  - type: Wagging
 
 - type: entity
   parent: OrganBaseOrganic
