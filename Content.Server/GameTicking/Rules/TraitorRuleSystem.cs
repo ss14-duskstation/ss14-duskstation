@@ -205,6 +205,7 @@ public sealed class TraitorRuleSystem : GameRuleSystem<TraitorRuleComponent>
         else
             sb.AppendLine(Loc.GetString("traitor-role-uplink-implant"));
 
+        sb.AppendLine(Loc.GetString("traitor-role-nuke-tc")); // Dusk Change: Brief traitors about bonus TC for scanning the nuke.
 
         return sb.ToString();
     }

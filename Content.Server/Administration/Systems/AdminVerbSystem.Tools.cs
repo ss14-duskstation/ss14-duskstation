@@ -7,6 +7,7 @@ using Content.Server.Hands.Systems;
 using Content.Server.Stack;
 using Content.Server.Station.Systems;
 using Content.Server.Weapons.Ranged.Systems;
+using Content.Shared._Dusk.HiddenStash; // Dusk Change: Hidden stash tricks
 using Content.Shared.Access;
 using Content.Shared.Access.Components;
 using Content.Shared.Access.Systems;
@@ -28,6 +29,7 @@ using Content.Shared.Stacks;
 using Content.Shared.Station.Components;
 using Content.Shared.Verbs;
 using Content.Shared.Weapons.Ranged.Components;
+using Content.Shared.Whitelist; // Dusk Change: Hidden stash tricks
 using Robust.Server.Physics;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
@@ -53,6 +55,7 @@ public sealed partial class AdminVerbSystem
     [Dependency] private readonly SharedBatterySystem _batterySystem = default!;
     [Dependency] private readonly MetaDataSystem _metaSystem = default!;
     [Dependency] private readonly GunSystem _gun = default!;
+    [Dependency] private HiddenStashSystem _stash = default!; // Dusk Change: Admin hidden stash verbs
 
     private void AddTricksVerbs(GetVerbsEvent<Verb> args)
     {
@@ -731,6 +734,61 @@ public sealed partial class AdminVerbSystem
             };
             args.Verbs.Add(setCapacity);
         }
+        // Start Dusk Change: Hidden stash admin verbs
+        Verb scanTarget5TC = new()
+        {
+            Text = Loc.GetString("admin-verbs-scan-target-5tc"),
+            Category = VerbCategory.Tricks,
+            Icon = new SpriteSpecifier.Rsi(new("/Textures/Objects/Specific/Syndicate/telecrystal.rsi"), "telecrystal"),
+            Act = () =>
+            {
+                EnsureComp<HiddenStashComponent>(args.Target, out var stash);
+                _stash.AddStash((args.Target, stash), new HiddenStash
+                {
+                    Identifier = "TraitorScanTarget",
+                    DoAfter = 15,
+                    Reward = "Telecrystal5",
+                    UserRoleWhitelist = new EntityWhitelist { Components = ["TraitorRole"] },
+                    ToolWhitelist = new EntityWhitelist { Components = ["Pda"] },
+                    SearchEffect = "EffectFlashRedspace",
+                    Verb = "hidden-stash-scan",
+                    Popup = "hidden-stash-scan-popup",
+                    PopupOthers = "hidden-stash-scan-popup-others",
+                    AnimatePickup = false,
+                    SearchSound = null,
+                    ExamineText = null
+                });
+            },
+            Impact = LogImpact.Medium,
+            Message = Loc.GetString("admin-verbs-scan-target-5tc-description"),
+            Priority = -30,
+        };
+        args.Verbs.Add(scanTarget5TC);
+        Verb hiddenStashCustom = new()
+        {
+            Text = Loc.GetString("admin-verbs-hidden-stash-custom"),
+            Category = VerbCategory.Tricks,
+            Icon = new SpriteSpecifier.Texture(new("/Textures/Interface/VerbIcons/close.svg.192dpi.png")),
+            Act = () =>
+            {
+                _quickDialog.OpenDialog(player, Loc.GetString("admin-verbs-hidden-stash-custom-title"), Loc.GetString("admin-verbs-hidden-stash-custom-id"), (string id) =>
+                {
+                    if (!_prototypeManager.Resolve(id, out _))
+                        return;
+
+                    EnsureComp<HiddenStashComponent>(args.Target, out var stash);
+                    _stash.AddStash((args.Target, stash), new HiddenStash
+                    {
+                        Reward = id
+                    });
+                });
+            },
+            Impact = LogImpact.Medium,
+            Message = Loc.GetString("admin-verbs-hidden-stash-custom-description"),
+            Priority = -31,
+        };
+        args.Verbs.Add(hiddenStashCustom);
+        // End Dusk Change
     }
 
     private void RefillEquippedTanks(EntityUid target, Gas gasType)
