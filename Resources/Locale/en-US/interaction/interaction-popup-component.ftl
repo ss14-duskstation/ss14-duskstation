@@ -95,11 +95,11 @@ petting-success-station-ai-others = { CAPITALIZE(THE($user)) } pets {THE($target
 
 fence-rattle-success = *rattle*
 
-## Patting players on the back. Dusk - Funky Change - hugging --> backpat
+## Hugging players
 
-hugging-success-generic = You pat {THE($target)} on the back.
-hugging-success-generic-others = { CAPITALIZE(THE($user)) } pats {THE($target)} on the back.
-hugging-success-generic-target = { CAPITALIZE(THE($user)) } pats you on the back.
+hugging-success-generic = You hug {THE($target)}.
+hugging-success-generic-others = { CAPITALIZE(THE($user)) } hugs {THE($target)}.
+hugging-success-generic-target = { CAPITALIZE(THE($user)) } hugs you.
 
 ## Other
 

@@ -180,9 +180,11 @@
   - type: Carriable # Dusk Change - Carrying system from nyanotrasen.
   - type: InteractionPopup
     successChance: 1
-    interactSuccessString: hugging-success-generic
+# Dusk Change Start - Hugging --> Patting
+    interactSuccessString: patting-success-generic
     interactSuccessSound: /Audio/Effects/thudswoosh.ogg
-    messagePerceivedByOthers: hugging-success-generic-others
+    messagePerceivedByOthers: patting-success-generic-others
+# Dusk Change End - Hugging --> Patting
 
 - type: entity
   parent: OrganBaseOrganic
