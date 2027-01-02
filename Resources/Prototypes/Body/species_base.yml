@@ -112,9 +112,11 @@
   - type: CanEnterCryostorage
   - type: InteractionPopup
     successChance: 1
-    interactSuccessString: hugging-success-generic
+# Dusk Change Start - Hugging --> Patting
+    interactSuccessString: patting-success-generic
     interactSuccessSound: /Audio/Effects/thudswoosh.ogg
-    messagePerceivedByOthers: hugging-success-generic-others
+    messagePerceivedByOthers: patting-success-generic-others
+# Dusk Change End - Hugging --> Patting
   - type: CanHostGuardian
   - type: NpcFactionMember
     factions:
@@ -241,3 +243,4 @@
   - type: StunVisuals
   - type: FootprintOwner # Dusk Change: starcup footprints
   - type: SetExamine # Dusk - Umbra Change, all species can set additional examine text.
+  - type: DuoEmote # Dusk - Funky change - DuoEmote Component

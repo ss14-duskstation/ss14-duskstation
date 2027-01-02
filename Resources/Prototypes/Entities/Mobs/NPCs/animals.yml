@@ -1494,6 +1494,10 @@
       path: /Audio/Animals/monkey_scream.ogg
   - type: Puller # Dusk Change: Monkeys pull with their tails
     faceTowards: false
+# Dusk Change Start - Funky - DuoEmote system + Tail Slap emote
+  - type: DuoEmote
+  - type: TailDuoEmote
+# Dusk Change End - Funky - DuoEmote system + Tail Slap emote
 
 
 - type: entity
@@ -1672,6 +1676,10 @@
         Blunt: 1
     clumsySound:
       path: /Audio/Voice/Reptilian/reptilian_scream.ogg
+# Dusk Change Start - Funky - DuoEmote system + Tail Slap emote
+  - type: DuoEmote
+  - type: TailDuoEmote
+# Dusk Change End - Funky - DuoEmote system + Tail Slap emote
 
 - type: entity
   id: MobBaseSyndicateKobold

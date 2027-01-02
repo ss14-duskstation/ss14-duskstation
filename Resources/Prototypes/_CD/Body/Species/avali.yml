@@ -201,6 +201,7 @@
   - type: FootprintOwner
     footprint: lizardFootprint
   # End Dusk Change
+  - type: TailDuoEmote # Dusk Change - Funky Change -Tail Slap Emote
 
 - type: entity
   parent: OrganBase

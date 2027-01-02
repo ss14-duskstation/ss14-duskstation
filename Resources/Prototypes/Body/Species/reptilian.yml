@@ -181,6 +181,7 @@
       295: 0.8
       285: 0.7
   - type: Wagging
+  - type: TailDuoEmote # Dusk Change - Funky Change -Tail Slap Emote
   # Start Dusk Change: starcup footprints
   - type: FootprintOwner
     footprint: lizardFootprint

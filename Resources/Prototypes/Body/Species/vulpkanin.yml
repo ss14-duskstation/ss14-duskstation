@@ -215,6 +215,7 @@
     sprite:
       sprite: Effects/creampie.rsi
       state: creampie_vulpkanin
+  - type: TailDuoEmote # Dusk Change - Funky Change -Tail Slap Emote
 
 - type: entity
   parent: OrganBaseOrganic
