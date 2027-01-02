@@ -3,7 +3,10 @@
   abstract: true
   parent: BaseStructure
   name: firelock
-  description: Apply crowbar.
+  # Start Dusk Change: Rewrite description
+  #description: Apply crowbar.
+  description: A firelock. Locks when there's a fire. In case of emergency, unscrew the maintenance panel to manually override the door's bolts.
+  # End Dusk Change
   components:
     - type: Anchorable
       flags:
@@ -110,6 +113,10 @@
       fuel: 5
       time: 3
     - type: Firelock
+    # Start Dusk Change: Forky firelock overhaul
+    - type: DoorBolt # Funky change
+    - type: FirelockBoltControl # Funky change
+    # End Dusk Change
     - type: Appearance
     - type: WiresVisuals
     - type: WiresPanel
@@ -117,6 +124,10 @@
       interfaces:
         enum.WiresUiKey.Key:
           type: WiresBoundUserInterface
+        # Start Dusk Change: Forky firelock overhaul
+        enum.FirelockOverrideUiKey.Key: # Funky change
+          type: FirelockOverrideBoundUserInterface # Funky change
+        # End Dusk Change
     - type: Physics
       canCollide: false
     - type: Airtight
