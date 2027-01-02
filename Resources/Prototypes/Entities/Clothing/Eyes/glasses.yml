@@ -252,7 +252,10 @@
   parent: [ClothingEyesBase, BaseCommandContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
   id: ClothingEyesGlassesCommand
   name: administration glasses
-  description: Upgraded sunglasses that provide flash immunity and show ID card status.
+  # Start Dusk Change: Rewrite descriptions | Kill Crew huds
+  #description: Upgraded sunglasses that provide flash immunity and show ID card status.
+  description: Fancy blue sunglasses, to match the suit.
+  # End Dusk Change
   components:
   - type: Sprite
     # Harmony Change - Changed sprite path
@@ -274,7 +277,7 @@
     - WhitelistChameleon
   - type: IdentityBlocker
     coverage: EYES
-  - type: ShowJobIcons
+  #- type: ShowJobIcons # Dusk Change: Kill Crew huds
 
 - type: entity
   parent: [ClothingEyesBase, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
